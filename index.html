@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Claire Torrez, IT audit and technology risk professional in San Diego. Explore work in technical GRC, cloud assurance, and compliance automation.">
+<title>Claire Torrez | IT Audit &amp; Technology Risk</title>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://clairetorrez.github.io/">
+<meta property="og:title" content="Claire Torrez | IT Audit &amp; Technology Risk">
+<meta property="og:description" content="Claire Torrez, IT audit and technology risk professional in San Diego. Explore work in technical GRC, cloud assurance, and compliance automation.">
+<meta property="og:image" content="https://clairetorrez.github.io/portrait.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="384">
+<meta property="og:image:height" content="384">
+<meta property="og:image:alt" content="Claire Torrez">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Claire Torrez | IT Audit &amp; Technology Risk">
+<meta name="twitter:description" content="Claire Torrez, IT audit and technology risk professional in San Diego. Explore work in technical GRC, cloud assurance, and compliance automation.">
+<meta name="twitter:image" content="https://clairetorrez.github.io/portrait.jpg">
+<meta name="twitter:image:alt" content="Claire Torrez">
+<link rel="icon" type="image/png" href="lantern.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+<script>
+try {
+  const theme = localStorage.getItem('portfolio-theme');
+  if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+} catch {}
+</script>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #f3f1eb;
+  --panel: #fffcf6;
+  --ink: #182a22;
+  --muted: #4d5d53;
+  --line: #d4d9ce;
+  --green: #214437;
+  --mint: #cee7b7;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.5 "DM Sans", system-ui, sans-serif; }
+.wrap { width: min(1320px, calc(100% - 48px)); margin-inline: auto; }
+a { color: inherit; text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid #527420; outline-offset: 3px; border-radius: 2px; }
+.skip { position: fixed; top: .5rem; left: 1rem; z-index: 2; padding: .75rem; color: white; background: var(--green); transform: translateY(-160%); }
+.skip:focus { transform: none; }
+header, footer, nav, .links, .card-links { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1rem; }
+header, footer { justify-content: space-between; }
+header { min-height: 64px; }
+.brand { display: inline-flex; align-items: center; gap: .6rem; font-weight: 700; text-decoration: none; min-height: 44px; }
+.brand-icon { display: block; width: 36px; height: 36px; flex: none; }
+nav a, .links a, .card a, footer a { display: inline-flex; align-items: center; gap: .3rem; min-height: 44px; }
+nav a { text-decoration: none; }
+nav a:hover, .card a:hover { text-decoration: underline; }
+.hero { display: grid; grid-template-columns: 1.25fr 1fr; align-items: center; overflow: hidden; border-radius: 22px; background: var(--green); color: white; }
+.hero > div:first-child { padding: clamp(1.4rem, 3.3vw, 3.25rem); }
+h1, h2, h3, p { margin: 0; }
+h1, h2 { font: 400 clamp(3.3rem, 6.5vw, 6.2rem)/.93 "Instrument Serif", Georgia, serif; letter-spacing: -.035em; }
+h1 { margin: .12em 0 .15em; }
+h2 { font-size: clamp(2.65rem, 4vw, 3.7rem); }
+h3 { font-size: 1.12rem; line-height: 1.25; }
+.eyebrow, .meta { color: var(--muted); font-size: .76rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 700; }
+.eyebrow { color: var(--mint); }
+.role { font-weight: 700; margin-bottom: .35rem; }
+.lead { max-width: 51ch; color: #edf3e8; }
+.links { margin-top: .9rem; }
+.button { padding-inline: .85rem; background: var(--mint); color: #182a22; border-radius: 6px; font-weight: 700; text-decoration: none; transition: background .18s ease; }
+.button:hover { background: #e9f5d1; }
+.hero a:focus-visible { outline-color: #eefbd6; }
+.scene { display: grid; place-items: center; min-height: 225px; height: 100%; position: relative; isolation: isolate; perspective: 700px; background: radial-gradient(ellipse at 52% 52%, #5a846a, transparent 63%); }
+.scene::before, .scene::after { content: ""; position: absolute; width: min(76%, 360px); aspect-ratio: 1; border: 1px solid #adcdb34d; border-radius: 50%; transform: rotateX(61deg) rotateZ(-22deg); z-index: -1; }
+.scene::after { scale: 1.2; }
+section:not(.hero) { margin-top: 1.65rem; padding-bottom: 1.55rem; border-bottom: 1px solid var(--line); }
+.cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .85rem; margin-top: .8rem; }
+.card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 13px; background: var(--panel); box-shadow: 0 2px 5px #182a2209; }
+
+
+
+
+
+
+
+
+
+
+.card-body { display: flex; flex: 1; flex-direction: column; gap: .42rem; padding: .85rem .9rem .25rem; }
+.card-body > a, .card-links { margin-top: auto; }
+.card a { font-size: .88rem; font-weight: 700; text-decoration: none; color: var(--green); }
+.card p, .job p, .background p { color: var(--muted); }
+.job { display: grid; grid-template-columns: minmax(14rem, 1fr) 2fr; gap: .4rem 1.2rem; padding: .75rem 0; }
+.job + .job { border-top: 1px solid var(--line); }
+.job:first-of-type { margin-top: .4rem; }
+.job .meta { margin-top: .15rem; }
+.background { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.background h3 { margin-bottom: .3rem; }
+footer { padding: .65rem 0; }
+@media (max-width: 1000px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) {
+  .wrap { width: calc(100% - 28px); }
+  header { padding: .35rem 0; }
+  .hero, .job, .background { grid-template-columns: 1fr; }
+  .scene { min-height: 138px; }
+  .scene::before, .scene::after { width: min(57%, 240px); }
+}
+@media (max-width: 445px) { .cards { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .button { transition: none; } }
+@media print { header, .scene, .links, footer { display: none; } .hero { display: block; background: white; color: black; } .hero .lead, .eyebrow { color: black; } .wrap { width: 100%; } article, section { break-inside: avoid; } }
+.job-roles { margin: .4rem 0 0; padding-inline-start: 1rem; }
+.job-roles li + li, .degree + .degree { margin-top: .65rem; }
+.degree h4 { margin: 0; font-size: 1rem; }
+.degree .meta { margin-top: .15rem; }
+.cert-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; list-style: none; padding: 0; margin: .8rem 0 0; }
+.cert-card { display: flex; flex-direction: column; gap: .3rem; padding: .8rem .95rem .28rem; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); }
+.cert-card a { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; align-self: start; margin-top: auto; font-size: .88rem; font-weight: 700; color: var(--green); }
+@media (max-width: 850px) { .cert-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 500px) { .cert-grid { grid-template-columns: 1fr; } }
+.job-details { margin: 0; padding-inline-start: 1.15rem; color: var(--muted); }
+.job-details li + li { margin-top: .35rem; }
+.card .project-preview { display: block; flex: none; aspect-ratio: 16 / 9; overflow: hidden; background: var(--line); border-bottom: 1px solid var(--line); }
+.project-preview img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.card .project-preview:focus-visible { outline-offset: -4px; }
+#about { margin-top: 1.25rem; padding-bottom: 1.1rem; }
+#about h2 { margin-bottom: .45rem; }
+.about-copy { max-width: 90ch; color: var(--muted); }
+.about-copy p + p { margin-top: .48rem; }
+.section-heading { display: flex; align-items: center; justify-content: space-between; gap: .75rem 1rem; flex-wrap: wrap; }
+.resume-download { display: inline-flex; align-items: center; min-height: 44px; }
+.resume-subhead, .resume-education { margin-top: 1rem; }
+.resume-education p { color: var(--muted); }
+.resume-education h3 { margin-bottom: .5rem; }
+#work .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.cert-group { margin-top: 1rem; }
+.cert-card h4 { margin: 0; font-size: 1rem; line-height: 1.3; }
+@media (max-width: 760px) { #work .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 550px) { #work .cards { grid-template-columns: 1fr; } }
+.skills { display:flex; flex-wrap:wrap; gap:.3rem; padding:0; margin:.15rem 0 .3rem; list-style:none; }
+.skills li { padding:.18rem .53rem; border:1px solid var(--line); border-radius:999px; background:#e9eee4; color:var(--green); font-size:.78rem; font-weight:600; }
+.timeline { display:grid; gap:.7rem; margin-top:.85rem; }
+.timeline-entry { display:grid; grid-template-columns: minmax(8rem, .9fr) 5fr; gap:1.15rem; }
+.timeline-date { padding:.85rem .8rem 0 0; border-right:1px solid var(--line); position:relative; color:var(--green); font-size:.87rem; font-weight:700; }
+.timeline-date::after { content:""; position:absolute; width:.5rem; aspect-ratio:1; top:1.18rem; right:-.28rem; border-radius:50%; background:var(--green); }
+.experience-card { min-width:0; border:1px solid var(--line); border-radius:12px; background:var(--panel); }
+.experience-card summary { display:grid; gap:.16rem; position:relative; cursor:pointer; list-style:none; padding:.8rem 2.25rem .8rem .95rem; }
+.experience-card summary::-webkit-details-marker { display:none; }
+.experience-card summary::after { content:"+"; position:absolute; top:.8rem; right:.9rem; font-weight:700; }
+.experience-card[open] summary::after { content:"×"; }
+.experience-title { font-size:1.05rem; font-weight:700; }
+.experience-org { font-size:.88rem; color:var(--green); }
+.experience-overview, .role-dates { color:var(--muted); }
+.experience-card .job-details { margin:0 .9rem .85rem; }
+.role-dates { margin:0 .95rem .55rem; font-size:.88rem; }
+@media(max-width:620px) {
+  .timeline-entry { grid-template-columns:1fr; gap:.2rem; }
+  .timeline-date { border:0; padding:.1rem 0; }
+  .timeline-date::after { display:none; }
+}
+@media print { .experience-card::details-content { content-visibility:visible; } }
+.connect-panel { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 2rem; padding:clamp(1rem,3vw,1.85rem); border:1px solid var(--line); border-radius:16px; background:var(--panel); }
+.connect-panel h2 { font-size:clamp(2.35rem,4vw,3.25rem); }
+.connect-panel p { color:var(--muted); margin-top:.45rem; }
+.connect-actions { display:flex; flex-wrap:wrap; gap:.65rem; }
+.connect-actions a { display:inline-flex; min-height:44px; align-items:center; justify-content:center; padding:0 1.15rem; border:1px solid var(--line); border-radius:999px; color:var(--green); font-weight:700; text-decoration:none; }
+.connect-actions a:first-child { background:var(--green); border-color:var(--green); color:white; }
+.connect-actions a:hover { text-decoration:underline; }
+.experience-static { display:grid; gap:.16rem; padding:.8rem .95rem; }
+.cert-label { display:flex; align-items:center; gap:.7rem; }
+.cert-label .meta { margin-top:.18rem; }
+.cert-badge { flex:none; object-fit:contain; border-radius:8px; }
+.skill-groups { margin-top:.75rem; }
+.skill-row { display:grid; grid-template-columns:minmax(12rem, 1fr) 3fr; align-items:center; gap:.5rem 1rem; padding:.55rem 0; }
+.skill-row + .skill-row { border-top:1px solid var(--line); }
+.skill-row .skills { margin:0; }
+@media (max-width:620px) { .skill-row { grid-template-columns:1fr; } }
+#cert-title::after { content:""; display:block; width:5.25rem; height:4px; margin-top:.55rem; border-radius:999px; background:var(--brand-rule); }
+.site-footer { display:block; margin-top:1.3rem; padding:0; background:#183b30; border:0; color:#f6f7ef; }
+.footer-layout { display:grid; grid-template-columns:1fr minmax(17rem, 1.35fr) auto; gap:1.1rem 2rem; padding-block:1.65rem .6rem; }
+.footer-name { font-size:1.2rem; font-weight:700; margin-bottom:.35rem; }
+.footer-identity p + p { color:#cbdad0; }
+.site-footer nav { display:block; }
+.site-footer h2 { font:700 .8rem/1.4 "DM Sans",system-ui,sans-serif; text-transform:uppercase; letter-spacing:.1em; color:#d1e8bf; margin-bottom:.35rem; }
+.site-footer ul { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 .6rem; list-style:none; padding:0; margin:0; }
+.site-footer a { color:#f6f7ef; font-size:.94rem; }
+.site-footer a:focus-visible { outline-color:#e4f7cb; }
+.footer-connect > div { display:flex; flex-wrap:wrap; gap:.5rem; }
+.footer-connect a { padding:0 .75rem; border:1px solid #77978a; border-radius:8px; text-decoration:none; }
+.footer-connect a:hover { background:#2b5144; }
+.footer-bottom { grid-column:1/-1; border-top:1px solid #55796b; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; column-gap:.5rem; font-size:clamp(.75rem,3.4vw,.88rem); }
+@media(max-width:720px) { .footer-layout { grid-template-columns:1fr auto; gap:.75rem 1rem; } .footer-identity { grid-column:1/-1; } }
+@media(max-width:520px) { .footer-layout { grid-template-columns:1fr; } }
+.featured-project { margin:.85rem 0 1rem; display:grid; grid-template-columns:1fr 1.25fr; border:1px solid var(--line); border-radius:14px; overflow:hidden; background:var(--panel); }
+.featured-project .project-preview { align-self:start; }
+.featured-copy { padding:1rem; }
+.featured-copy h3 { font-size:1.5rem; margin:.25rem 0; }
+.featured-copy > p:not(.meta), .case-details dd, .lab-implementations p:not(.meta) { color:var(--muted); }
+.featured-copy .card-links a, .lab-collection a { display:inline-flex; align-items:center; min-height:44px; font-weight:700; font-size:.9rem; }
+.case-details { border-top:1px solid var(--line); margin-top:.35rem; }
+.case-details summary { cursor:pointer; padding:.65rem 0; font-weight:700; }
+.case-details dl { margin:0; }
+.case-details dt { font-weight:700; }
+.case-details dd { margin:0 0 .65rem; }
+.lab-collection { margin-top:1.1rem; }
+.lab-implementations { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.75rem; }
+.lab-implementations article { border:1px solid var(--line); border-radius:10px; background:var(--panel); padding:.75rem .9rem .25rem; }
+.lab-implementations h4 { margin:.25rem 0; }
+@media(max-width:760px) { .featured-project { grid-template-columns:1fr; } .lab-implementations { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:500px) { .lab-implementations { grid-template-columns:1fr; } }
+:root { --brand-gold:#efc78d; --brand-soft:#e6eee3; --brand-rule:linear-gradient(90deg,#4d936f,#d8a65f); }
+.hero { background:linear-gradient(115deg,#193b30 45%,#295245); }
+.eyebrow { color:var(--brand-gold); }
+.scene { background:radial-gradient(ellipse at center,#dfb46a45,transparent 66%); }
+.lantern-hero { isolation:isolate; position:relative; width:clamp(110px,15vw,160px); aspect-ratio:1; transform:rotate(-8deg); }
+.lantern-hero::before { content:""; position:absolute; inset:0; z-index:-1; transform:translate(12px,12px); border:1px solid #d6b17e85; border-radius:27%; background:#15382a; }
+.lantern-hero img { display:block; width:100%; height:auto; filter:drop-shadow(0 18px 26px #0d251b66); }
+main h2::after { content:""; display:block; width:3rem; height:3px; margin-top:.45rem; border-radius:999px; background:var(--brand-rule); }
+#cert-title::after { width:4.5rem; }
+.card, .featured-project, .cert-card, .experience-card { box-shadow:0 3px 12px #18372b0a; }
+.skills li { background:var(--brand-soft); }
+.footer-name { display:flex; align-items:center; gap:.55rem; }
+.footer-name img { flex:none; }
+body { background:var(--outer-paper); }
+.site-frame { width:min(1432px,calc(100% - 48px)); margin:24px auto; background:var(--paper); border:1px solid var(--frame-line); border-radius:22px; overflow:clip; }
+@media(max-width:620px) { .site-frame { width:calc(100% - 16px); margin:8px auto; border-radius:13px; } }
+@media print { .site-frame { border:0; margin:0; width:100%; } }
+:root { --outer-paper:#e9e2d8; --frame-line:#bcb0a0; --dark-accent:#c5dfba; --connect-fill:var(--green); }
+.theme-toggle { min-width:44px; min-height:44px; display:grid; place-items:center; border:1px solid var(--line); border-radius:50%; background:var(--panel); color:var(--ink); cursor:pointer; }
+.theme-toggle[hidden] { display:none; }
+.theme-toggle:focus-visible { outline:3px solid #769363; outline-offset:3px; }
+.theme-toggle span { width:16px; height:16px; border-radius:50%; box-shadow:-5px 3px 0 0 currentColor; transform:translate(2px,-2px); }
+.theme-toggle[aria-pressed="true"] span { box-shadow:0 0 0 3px currentColor; transform:none; width:9px; height:9px; }
+.about-copy strong { color:var(--ink); }
+:root[data-theme="dark"] { color-scheme:dark; --outer-paper:#141e21; --paper:#202e30; --panel:#29393a; --ink:#f0f1e8; --muted:#d4ded5; --line:#506563; --frame-line:#667971; --green:#c5dfba; --brand-soft:#344942; --connect-fill:#234539; }
+:root[data-theme="dark"] .connect-actions a:first-child { background:var(--connect-fill); color:#f6f7ef; }
+:root[data-theme="dark"] a:focus-visible { outline-color:var(--dark-accent); }
+:root[data-theme="dark"] .site-footer { background:#172a27; }
+@media (min-width: 900px) {
+  html { font-size: 15px; }
+  .site-frame { width:min(1220px,calc(100% - 64px)); margin:20px auto; }
+  .wrap { width:min(1140px,calc(100% - 52px)); }
+  header { min-height:56px; }
+  .hero > div:first-child { padding:clamp(1.65rem,2.6vw,2.35rem); }
+  h1 { font-size:clamp(3.5rem,5vw,5.65rem); }
+  h2 { font-size:clamp(2.5rem,3.5vw,3.35rem); }
+  .scene { min-height:190px; }
+  .lantern-hero { width:clamp(104px,11vw,142px); }
+  section:not(.hero) { margin-top:1.3rem; padding-bottom:1.2rem; }
+  #about { margin-top:1.15rem; padding-bottom:.95rem; }
+}
+#work .cards .card-body { padding:1rem .95rem .35rem; }
+#name em { color:#b9e4df; font-weight:400; }
+.notes-repo { padding:.6rem 0; }
+#notes .lab-implementations { margin-top:.85rem; align-items:start; }
+#notes article h3 { margin:.25rem 0 .4rem; }
+#notes summary { cursor:pointer; font-weight:700; padding:.45rem 0; color:var(--green); }
+#notes details p { margin:.45rem 0; }
+#notes details a { display:inline-flex; align-items:center; min-height:44px; }
+.activity-list { list-style:none; margin:.65rem 0 0; padding:0; border:1px solid var(--line); border-radius:10px; background:var(--panel); }
+.activity-list li { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; column-gap:1rem; padding:.2rem .85rem; }
+.activity-list li + li { border-top:1px solid var(--line); }
+.activity-list li > span { font-weight:700; }
+.activity-list a { display:inline-flex; flex-wrap:wrap; align-items:center; gap:.2rem .65rem; min-height:44px; }
+.activity-list time { color:var(--muted); font-size:.86rem; }
+.activity-label { font-size:.86rem; }
+.brand-mark { position:relative; display:inline-flex; flex:none; }
+.brand-mark::after, .lantern-hero::after {
+  content:""; position:absolute; top:4%; right:-10%; width:20%; aspect-ratio:1;
+  background:#f8d48d; clip-path:polygon(50% 0%,63% 37%,100% 50%,63% 63%,50% 100%,37% 63%,0% 50%,37% 37%);
+  opacity:0; pointer-events:none;
+}
+.brand:focus-visible .brand-mark img, .brand:hover .brand-mark img, .lantern-hero:hover img {
+  filter:drop-shadow(0 0 8px #eeba60a6);
+}
+.brand:focus-visible .brand-mark::after, .brand:hover .brand-mark::after, .lantern-hero:hover::after { opacity:1; }
+@media(prefers-reduced-motion:no-preference) {
+  .brand-mark img, .lantern-hero img { transition:filter .22s ease; }
+  .brand:focus-visible .brand-mark::after, .brand:hover .brand-mark::after, .lantern-hero:hover::after { animation:lantern-sparkle .65s ease-out both; }
+  @keyframes lantern-sparkle {
+    from { opacity:0; transform:scale(.25) rotate(-25deg); }
+    48% { opacity:1; transform:scale(1.3) rotate(12deg); }
+    to { opacity:1; transform:scale(1) rotate(0); }
+  }
+}
+html:not([data-theme="dark"]) body { isolation:isolate; }
+
+@media print { html:not([data-theme="dark"]) body { background:white; } body::before { display:none; } }
+.site-footer nav ul { grid-template-columns:repeat(3,minmax(0,1fr)); max-width:23rem; gap:0 .9rem; }
+.site-footer nav li a { text-decoration:none; }
+.site-footer nav li a:hover { text-decoration:underline; }
+.site-footer .footer-connect h2 a { display:inline; min-height:0; padding:0; border:0; border-radius:0; color:inherit; font:inherit; }
+.site-footer .footer-connect h2 a:hover { background:transparent; text-decoration:underline; }
+@media(max-width:380px) { .site-footer nav ul { column-gap:.4rem; } }
+
+html:not([data-theme="dark"]) .site-frame { margin-top:20px; box-shadow:0 12px 45px #463b2f17; }
+@media(max-width:620px) { html:not([data-theme="dark"]) .site-frame { margin-top:8px; } }
+@media print { body::after { display:none; } }
+.courtyard-accent {
+  position:absolute;
+  inset:0 0 0 15%;
+  pointer-events:none;
+  background:url("bougainvillea-orange-natural.webp") right top / cover no-repeat;
+  opacity:.36;
+  filter:saturate(.78);
+  mask-image:linear-gradient(100deg,transparent 6%, #000 76%);
+}
+.scene { overflow:hidden; background:radial-gradient(ellipse at center,#dfb46a45,transparent 66%); }
+@media(max-width:620px) { .courtyard-accent { inset:0; opacity:.27; } }
+.learning-update { margin-top:.8rem; padding:.8rem .95rem; border:1px solid var(--line); border-radius:10px; background:var(--panel); }
+.learning-update p { margin-top:.25rem; max-width:78ch; color:var(--muted); }
+.card .project-credit { padding-inline-start:.55rem; border-inline-start:2px solid var(--frame-line); font-size:.88rem; }
+.card .project-credit a { display:inline; min-height:0; font-size:inherit; text-decoration:underline; }
+@media(max-width:500px) {
+  .portfolio-metrics div:nth-child(3) { border-inline-start:0; }
+  .portfolio-metrics div:nth-child(n+3) { border-top:1px solid var(--line); }
+}
+.hero { gap:1rem 2rem; padding-inline-end:clamp(1rem,3vw,2.3rem); }
+.hero-download { padding-inline:.85rem; border:1px solid #a5c5b7; border-radius:6px; font-weight:700; text-decoration:none; }
+.hero-download:hover { background:#ffffff12; }
+.hero .profile-card { padding:1rem; margin-block:1rem; border:1px solid #74998a; border-radius:12px; background:#14372d; color:#f7f7ee; }
+.profile-identity { display:flex; align-items:center; gap:.75rem; }
+.profile-photo { flex:none; width:96px; height:96px; object-fit:cover; border-radius:14px; }
+.profile-name { font-size:1.15rem; font-weight:700; }
+.profile-identity p + p, .profile-facts dt { color:#d4e3da; font-size:.86rem; }
+.profile-facts { display:grid; grid-template-columns:1fr 1fr; gap:.55rem 1rem; border-block:1px solid #55786a; padding:.55rem 0; margin:.6rem 0; }
+.profile-facts dd { margin:0; font-weight:700; }
+.hero .skills li { background:#244e41; color:#edf5e9; border-color:#779f8e; }
+.timeline-panel { min-width:0; border:1px solid var(--line); border-inline-start:3px solid #759b85; border-radius:12px; background:var(--panel); }
+.timeline-panel .experience-card { border:0; background:transparent; box-shadow:none; }
+.timeline-panel .experience-skills { margin:.1rem .95rem .7rem; }
+.credentials-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:1rem; align-items:start; margin-top:.85rem; }
+.education-panel, .certifications-panel { padding:.9rem; border:1px solid var(--line); border-radius:12px; background:var(--panel); }
+.education-panel h3 { margin-bottom:.65rem; }
+.education-panel .degree p:not(.meta) { color:var(--muted); }
+.certifications-panel .cert-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+@media(max-width:760px) { .hero { grid-template-columns:1fr; gap:0; padding-inline-end:0; } .hero .profile-card { margin:0 1.35rem 1.35rem; } .credentials-layout { grid-template-columns:1fr; } }
+@media(max-width:530px) { .certifications-panel .cert-grid { grid-template-columns:1fr; } }
+@media print { .profile-card { display:none; } }
+.hero .profile-card { position:relative; isolation:isolate; overflow:hidden; }
+.profile-bougainvillea { position:absolute; inset:0 0 auto 28%; height:100%; pointer-events:none; z-index:-1; background:url("bougainvillea-orange-natural.webp") right top / cover no-repeat; opacity:.62; mask-image:linear-gradient(115deg,transparent 23%,#000 79%); }
+.profile-identity, .profile-facts { position:relative; }
+@media(max-width:410px) { .profile-photo { width:72px; height:72px; } }
+.credentials-layout { display:block; margin-top:.85rem; }
+.education-panel, .certifications-panel { padding:0; border:0; border-radius:0; background:none; }
+.education-panel { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem 1rem; }
+.education-panel h3 { grid-column:1/-1; margin:0; }
+.education-panel .degree { margin:0; padding:.72rem .85rem; border:1px solid var(--line); border-radius:9px; background:var(--panel); }
+.certifications-panel { margin-top:1rem; padding-top:.85rem; border-top:1px solid var(--line); }
+.certifications-panel .cert-group { margin-top:.65rem; }
+.certifications-panel .cert-group > h3 { font-size:.88rem; color:var(--muted); }
+.certifications-panel .cert-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:.75rem 1rem; margin-top:.45rem; }
+.certifications-panel .cert-card { border-radius:9px; box-shadow:none; }
+.certifications-panel .cert-badge { width:42px; height:42px; }
+@media(max-width:800px) { .certifications-panel .cert-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:530px) { .education-panel, .certifications-panel .cert-grid { grid-template-columns:1fr; } }
+.profile-overview { display:grid; grid-template-columns:auto minmax(0,1fr); align-items:center; gap:1rem; position:relative; }
+.profile-overview .profile-facts { margin:0; padding:0; border:0; grid-template-columns:1fr; gap:.55rem; }
+.profile-overview .profile-facts dd { font-size:.98rem; }
+.profile-card > .skills { border-top:1px solid #55786a; margin-top:.85rem; padding-top:.65rem; }
+.portrait-sparkle { position:relative; display:block; justify-self:start; }
+.portrait-sparkle .profile-photo { display:block; }
+.portrait-sparkle::after { content:""; position:absolute; top:-6px; right:-7px; width:19px; aspect-ratio:1; background:#f8d48d; clip-path:polygon(50% 0%,63% 37%,100% 50%,63% 63%,50% 100%,37% 63%,0% 50%,37% 37%); opacity:0; pointer-events:none; }
+@media(hover:hover) {
+  .portrait-sparkle:hover::after { opacity:1; }
+  .portrait-sparkle:hover .profile-photo { box-shadow:0 0 14px #eeba6080; }
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference) {
+  .portrait-sparkle:hover::after { animation:lantern-sparkle .65s ease-out both; }
+  .portrait-sparkle .profile-photo { transition:box-shadow .22s ease; }
+}
+.site-footer { position:relative; isolation:isolate; overflow:hidden; }
+.site-footer::before {
+  content:""; position:absolute; z-index:-1; pointer-events:none;
+  width:clamp(185px,29vw,385px); aspect-ratio:3/2;
+  inset:auto -1.9rem -2.45rem auto;
+  background:url("footer-palm.webp") center / contain no-repeat;
+  opacity:.15;
+}
+@media(max-width:520px) { .site-footer::before { opacity:.1; inset:auto -2.4rem -1.6rem auto; } }
+/* Fine dither in the page margins. */
+body {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2296%22%20height%3D%2296%22%3E%3Cpath%20fill%3D%22%23211a16%22%20opacity%3D%22.13%22%20d%3D%22M2%200h1v1h-1zM10%200h1v1h-1zM15%200h1v1h-1zM17%200h1v1h-1zM21%200h1v1h-1zM22%200h1v1h-1zM26%200h1v1h-1zM38%200h1v1h-1zM45%200h1v1h-1zM48%200h1v1h-1zM58%200h1v1h-1zM62%200h1v1h-1zM68%200h1v1h-1zM71%200h1v1h-1zM73%200h1v1h-1zM75%200h1v1h-1zM84%200h1v1h-1zM4%201h1v1h-1zM10%201h1v1h-1zM15%201h1v1h-1zM16%201h1v1h-1zM18%201h1v1h-1zM20%201h1v1h-1zM36%201h1v1h-1zM54%201h1v1h-1zM57%201h1v1h-1zM60%201h1v1h-1zM65%201h1v1h-1zM70%201h1v1h-1zM73%201h1v1h-1zM77%201h1v1h-1zM90%201h1v1h-1zM17%202h1v1h-1zM19%202h1v1h-1zM21%202h1v1h-1zM23%202h1v1h-1zM24%202h1v1h-1zM40%202h1v1h-1zM41%202h1v1h-1zM56%202h1v1h-1zM57%202h1v1h-1zM62%202h1v1h-1zM63%202h1v1h-1zM65%202h1v1h-1zM70%202h1v1h-1zM74%202h1v1h-1zM75%202h1v1h-1zM2%203h1v1h-1zM4%203h1v1h-1zM8%203h1v1h-1zM36%203h1v1h-1zM37%203h1v1h-1zM38%203h1v1h-1zM40%203h1v1h-1zM48%203h1v1h-1zM66%203h1v1h-1zM70%203h1v1h-1zM79%203h1v1h-1zM6%204h1v1h-1zM17%204h1v1h-1zM19%204h1v1h-1zM22%204h1v1h-1zM37%204h1v1h-1zM41%204h1v1h-1zM50%204h1v1h-1zM52%204h1v1h-1zM54%204h1v1h-1zM62%204h1v1h-1zM67%204h1v1h-1zM75%204h1v1h-1zM87%204h1v1h-1zM88%204h1v1h-1zM89%204h1v1h-1zM91%204h1v1h-1zM0%205h1v1h-1zM1%205h1v1h-1zM17%205h1v1h-1zM19%205h1v1h-1zM25%205h1v1h-1zM31%205h1v1h-1zM35%205h1v1h-1zM47%205h1v1h-1zM52%205h1v1h-1zM56%205h1v1h-1zM59%205h1v1h-1zM0%206h1v1h-1zM3%206h1v1h-1zM5%206h1v1h-1zM10%206h1v1h-1zM20%206h1v1h-1zM22%206h1v1h-1zM41%206h1v1h-1zM43%206h1v1h-1zM49%206h1v1h-1zM50%206h1v1h-1zM53%206h1v1h-1zM54%206h1v1h-1zM55%206h1v1h-1zM59%206h1v1h-1zM60%206h1v1h-1zM65%206h1v1h-1zM68%206h1v1h-1zM69%206h1v1h-1zM77%206h1v1h-1zM80%206h1v1h-1zM89%206h1v1h-1zM91%206h1v1h-1zM30%207h1v1h-1zM34%207h1v1h-1zM38%207h1v1h-1zM41%207h1v1h-1zM46%207h1v1h-1zM47%207h1v1h-1zM53%207h1v1h-1zM57%207h1v1h-1zM63%207h1v1h-1zM65%207h1v1h-1zM69%207h1v1h-1zM70%207h1v1h-1zM77%207h1v1h-1zM82%207h1v1h-1zM85%207h1v1h-1zM92%207h1v1h-1zM6%208h1v1h-1zM19%208h1v1h-1zM24%208h1v1h-1zM28%208h1v1h-1zM30%208h1v1h-1zM32%208h1v1h-1zM39%208h1v1h-1zM42%208h1v1h-1zM44%208h1v1h-1zM51%208h1v1h-1zM58%208h1v1h-1zM61%208h1v1h-1zM65%208h1v1h-1zM71%208h1v1h-1zM73%208h1v1h-1zM75%208h1v1h-1zM79%208h1v1h-1zM81%208h1v1h-1zM87%208h1v1h-1zM89%208h1v1h-1zM6%209h1v1h-1zM22%209h1v1h-1zM26%209h1v1h-1zM33%209h1v1h-1zM34%209h1v1h-1zM35%209h1v1h-1zM37%209h1v1h-1zM47%209h1v1h-1zM49%209h1v1h-1zM54%209h1v1h-1zM63%209h1v1h-1zM65%209h1v1h-1zM68%209h1v1h-1zM77%209h1v1h-1zM78%209h1v1h-1zM80%209h1v1h-1zM81%209h1v1h-1zM85%209h1v1h-1zM86%209h1v1h-1zM88%209h1v1h-1zM93%209h1v1h-1zM95%209h1v1h-1zM14%2010h1v1h-1zM17%2010h1v1h-1zM22%2010h1v1h-1zM24%2010h1v1h-1zM32%2010h1v1h-1zM35%2010h1v1h-1zM42%2010h1v1h-1zM43%2010h1v1h-1zM46%2010h1v1h-1zM53%2010h1v1h-1zM56%2010h1v1h-1zM60%2010h1v1h-1zM61%2010h1v1h-1zM75%2010h1v1h-1zM77%2010h1v1h-1zM86%2010h1v1h-1zM88%2010h1v1h-1zM89%2010h1v1h-1zM90%2010h1v1h-1zM92%2010h1v1h-1zM95%2010h1v1h-1zM14%2011h1v1h-1zM21%2011h1v1h-1zM26%2011h1v1h-1zM27%2011h1v1h-1zM30%2011h1v1h-1zM31%2011h1v1h-1zM34%2011h1v1h-1zM47%2011h1v1h-1zM53%2011h1v1h-1zM57%2011h1v1h-1zM60%2011h1v1h-1zM76%2011h1v1h-1zM78%2011h1v1h-1zM80%2011h1v1h-1zM85%2011h1v1h-1zM87%2011h1v1h-1zM89%2011h1v1h-1zM4%2012h1v1h-1zM11%2012h1v1h-1zM13%2012h1v1h-1zM15%2012h1v1h-1zM17%2012h1v1h-1zM20%2012h1v1h-1zM35%2012h1v1h-1zM39%2012h1v1h-1zM41%2012h1v1h-1zM42%2012h1v1h-1zM45%2012h1v1h-1zM53%2012h1v1h-1zM60%2012h1v1h-1zM65%2012h1v1h-1zM70%2012h1v1h-1zM73%2012h1v1h-1zM75%2012h1v1h-1zM79%2012h1v1h-1zM84%2012h1v1h-1zM14%2013h1v1h-1zM15%2013h1v1h-1zM18%2013h1v1h-1zM28%2013h1v1h-1zM34%2013h1v1h-1zM55%2013h1v1h-1zM59%2013h1v1h-1zM61%2013h1v1h-1zM63%2013h1v1h-1zM73%2013h1v1h-1zM81%2013h1v1h-1zM86%2013h1v1h-1zM91%2013h1v1h-1zM2%2014h1v1h-1zM6%2014h1v1h-1zM7%2014h1v1h-1zM8%2014h1v1h-1zM19%2014h1v1h-1zM21%2014h1v1h-1zM25%2014h1v1h-1zM34%2014h1v1h-1zM40%2014h1v1h-1zM44%2014h1v1h-1zM47%2014h1v1h-1zM57%2014h1v1h-1zM64%2014h1v1h-1zM72%2014h1v1h-1zM94%2014h1v1h-1zM95%2014h1v1h-1zM3%2015h1v1h-1zM4%2015h1v1h-1zM6%2015h1v1h-1zM10%2015h1v1h-1zM11%2015h1v1h-1zM14%2015h1v1h-1zM22%2015h1v1h-1zM35%2015h1v1h-1zM36%2015h1v1h-1zM60%2015h1v1h-1zM69%2015h1v1h-1zM75%2015h1v1h-1zM78%2015h1v1h-1zM80%2015h1v1h-1zM82%2015h1v1h-1zM83%2015h1v1h-1zM90%2015h1v1h-1zM7%2016h1v1h-1zM13%2016h1v1h-1zM18%2016h1v1h-1zM21%2016h1v1h-1zM22%2016h1v1h-1zM23%2016h1v1h-1zM33%2016h1v1h-1zM35%2016h1v1h-1zM36%2016h1v1h-1zM37%2016h1v1h-1zM43%2016h1v1h-1zM50%2016h1v1h-1zM55%2016h1v1h-1zM68%2016h1v1h-1zM80%2016h1v1h-1zM86%2016h1v1h-1zM88%2016h1v1h-1zM89%2016h1v1h-1zM92%2016h1v1h-1zM93%2016h1v1h-1zM95%2016h1v1h-1zM4%2017h1v1h-1zM14%2017h1v1h-1zM18%2017h1v1h-1zM19%2017h1v1h-1zM21%2017h1v1h-1zM31%2017h1v1h-1zM61%2017h1v1h-1zM62%2017h1v1h-1zM66%2017h1v1h-1zM81%2017h1v1h-1zM86%2017h1v1h-1zM88%2017h1v1h-1zM90%2017h1v1h-1zM91%2017h1v1h-1zM94%2017h1v1h-1zM2%2018h1v1h-1zM11%2018h1v1h-1zM17%2018h1v1h-1zM23%2018h1v1h-1zM29%2018h1v1h-1zM33%2018h1v1h-1zM34%2018h1v1h-1zM37%2018h1v1h-1zM49%2018h1v1h-1zM50%2018h1v1h-1zM51%2018h1v1h-1zM62%2018h1v1h-1zM71%2018h1v1h-1zM72%2018h1v1h-1zM84%2018h1v1h-1zM4%2019h1v1h-1zM19%2019h1v1h-1zM32%2019h1v1h-1zM42%2019h1v1h-1zM45%2019h1v1h-1zM47%2019h1v1h-1zM49%2019h1v1h-1zM55%2019h1v1h-1zM58%2019h1v1h-1zM61%2019h1v1h-1zM68%2019h1v1h-1zM80%2019h1v1h-1zM89%2019h1v1h-1zM90%2019h1v1h-1zM91%2019h1v1h-1zM92%2019h1v1h-1zM5%2020h1v1h-1zM10%2020h1v1h-1zM11%2020h1v1h-1zM19%2020h1v1h-1zM22%2020h1v1h-1zM29%2020h1v1h-1zM33%2020h1v1h-1zM39%2020h1v1h-1zM41%2020h1v1h-1zM45%2020h1v1h-1zM64%2020h1v1h-1zM0%2021h1v1h-1zM23%2021h1v1h-1zM27%2021h1v1h-1zM55%2021h1v1h-1zM56%2021h1v1h-1zM57%2021h1v1h-1zM61%2021h1v1h-1zM62%2021h1v1h-1zM72%2021h1v1h-1zM2%2022h1v1h-1zM18%2022h1v1h-1zM23%2022h1v1h-1zM26%2022h1v1h-1zM35%2022h1v1h-1zM44%2022h1v1h-1zM45%2022h1v1h-1zM50%2022h1v1h-1zM51%2022h1v1h-1zM59%2022h1v1h-1zM70%2022h1v1h-1zM77%2022h1v1h-1zM79%2022h1v1h-1zM82%2022h1v1h-1zM84%2022h1v1h-1zM85%2022h1v1h-1zM90%2022h1v1h-1zM92%2022h1v1h-1zM5%2023h1v1h-1zM10%2023h1v1h-1zM19%2023h1v1h-1zM20%2023h1v1h-1zM21%2023h1v1h-1zM39%2023h1v1h-1zM43%2023h1v1h-1zM48%2023h1v1h-1zM51%2023h1v1h-1zM54%2023h1v1h-1zM67%2023h1v1h-1zM83%2023h1v1h-1zM91%2023h1v1h-1zM4%2024h1v1h-1zM9%2024h1v1h-1zM10%2024h1v1h-1zM16%2024h1v1h-1zM20%2024h1v1h-1zM29%2024h1v1h-1zM30%2024h1v1h-1zM32%2024h1v1h-1zM33%2024h1v1h-1zM41%2024h1v1h-1zM43%2024h1v1h-1zM51%2024h1v1h-1zM52%2024h1v1h-1zM55%2024h1v1h-1zM56%2024h1v1h-1zM68%2024h1v1h-1zM69%2024h1v1h-1zM73%2024h1v1h-1zM76%2024h1v1h-1zM80%2024h1v1h-1zM81%2024h1v1h-1zM82%2024h1v1h-1zM83%2024h1v1h-1zM85%2024h1v1h-1zM89%2024h1v1h-1zM4%2025h1v1h-1zM8%2025h1v1h-1zM15%2025h1v1h-1zM23%2025h1v1h-1zM25%2025h1v1h-1zM26%2025h1v1h-1zM27%2025h1v1h-1zM28%2025h1v1h-1zM30%2025h1v1h-1zM34%2025h1v1h-1zM41%2025h1v1h-1zM59%2025h1v1h-1zM65%2025h1v1h-1zM66%2025h1v1h-1zM71%2025h1v1h-1zM74%2025h1v1h-1zM94%2025h1v1h-1zM8%2026h1v1h-1zM9%2026h1v1h-1zM16%2026h1v1h-1zM20%2026h1v1h-1zM35%2026h1v1h-1zM39%2026h1v1h-1zM46%2026h1v1h-1zM49%2026h1v1h-1zM51%2026h1v1h-1zM54%2026h1v1h-1zM55%2026h1v1h-1zM61%2026h1v1h-1zM64%2026h1v1h-1zM65%2026h1v1h-1zM72%2026h1v1h-1zM81%2026h1v1h-1zM5%2027h1v1h-1zM11%2027h1v1h-1zM20%2027h1v1h-1zM28%2027h1v1h-1zM35%2027h1v1h-1zM38%2027h1v1h-1zM41%2027h1v1h-1zM44%2027h1v1h-1zM51%2027h1v1h-1zM56%2027h1v1h-1zM71%2027h1v1h-1zM90%2027h1v1h-1zM5%2028h1v1h-1zM7%2028h1v1h-1zM13%2028h1v1h-1zM29%2028h1v1h-1zM50%2028h1v1h-1zM52%2028h1v1h-1zM87%2028h1v1h-1zM5%2029h1v1h-1zM8%2029h1v1h-1zM12%2029h1v1h-1zM13%2029h1v1h-1zM18%2029h1v1h-1zM20%2029h1v1h-1zM23%2029h1v1h-1zM25%2029h1v1h-1zM37%2029h1v1h-1zM38%2029h1v1h-1zM39%2029h1v1h-1zM50%2029h1v1h-1zM54%2029h1v1h-1zM56%2029h1v1h-1zM60%2029h1v1h-1zM68%2029h1v1h-1zM70%2029h1v1h-1zM81%2029h1v1h-1zM85%2029h1v1h-1zM88%2029h1v1h-1zM2%2030h1v1h-1zM7%2030h1v1h-1zM8%2030h1v1h-1zM39%2030h1v1h-1zM43%2030h1v1h-1zM45%2030h1v1h-1zM49%2030h1v1h-1zM58%2030h1v1h-1zM62%2030h1v1h-1zM79%2030h1v1h-1zM80%2030h1v1h-1zM89%2030h1v1h-1zM93%2030h1v1h-1zM5%2031h1v1h-1zM17%2031h1v1h-1zM25%2031h1v1h-1zM29%2031h1v1h-1zM40%2031h1v1h-1zM43%2031h1v1h-1zM49%2031h1v1h-1zM57%2031h1v1h-1zM64%2031h1v1h-1zM72%2031h1v1h-1zM73%2031h1v1h-1zM78%2031h1v1h-1zM1%2032h1v1h-1zM7%2032h1v1h-1zM31%2032h1v1h-1zM39%2032h1v1h-1zM44%2032h1v1h-1zM46%2032h1v1h-1zM47%2032h1v1h-1zM48%2032h1v1h-1zM55%2032h1v1h-1zM61%2032h1v1h-1zM62%2032h1v1h-1zM71%2032h1v1h-1zM79%2032h1v1h-1zM81%2032h1v1h-1zM83%2032h1v1h-1zM87%2032h1v1h-1zM90%2032h1v1h-1zM93%2032h1v1h-1zM95%2032h1v1h-1zM10%2033h1v1h-1zM35%2033h1v1h-1zM42%2033h1v1h-1zM59%2033h1v1h-1zM62%2033h1v1h-1zM67%2033h1v1h-1zM78%2033h1v1h-1zM79%2033h1v1h-1zM84%2033h1v1h-1zM94%2033h1v1h-1zM16%2034h1v1h-1zM17%2034h1v1h-1zM21%2034h1v1h-1zM27%2034h1v1h-1zM31%2034h1v1h-1zM32%2034h1v1h-1zM39%2034h1v1h-1zM41%2034h1v1h-1zM47%2034h1v1h-1zM49%2034h1v1h-1zM50%2034h1v1h-1zM53%2034h1v1h-1zM59%2034h1v1h-1zM67%2034h1v1h-1zM68%2034h1v1h-1zM78%2034h1v1h-1zM79%2034h1v1h-1zM13%2035h1v1h-1zM20%2035h1v1h-1zM26%2035h1v1h-1zM27%2035h1v1h-1zM39%2035h1v1h-1zM42%2035h1v1h-1zM50%2035h1v1h-1zM56%2035h1v1h-1zM62%2035h1v1h-1zM76%2035h1v1h-1zM85%2035h1v1h-1zM88%2035h1v1h-1zM1%2036h1v1h-1zM6%2036h1v1h-1zM12%2036h1v1h-1zM15%2036h1v1h-1zM19%2036h1v1h-1zM28%2036h1v1h-1zM29%2036h1v1h-1zM31%2036h1v1h-1zM35%2036h1v1h-1zM38%2036h1v1h-1zM40%2036h1v1h-1zM53%2036h1v1h-1zM59%2036h1v1h-1zM60%2036h1v1h-1zM71%2036h1v1h-1zM72%2036h1v1h-1zM73%2036h1v1h-1zM74%2036h1v1h-1zM78%2036h1v1h-1zM83%2036h1v1h-1zM0%2037h1v1h-1zM5%2037h1v1h-1zM8%2037h1v1h-1zM10%2037h1v1h-1zM16%2037h1v1h-1zM22%2037h1v1h-1zM26%2037h1v1h-1zM31%2037h1v1h-1zM36%2037h1v1h-1zM42%2037h1v1h-1zM44%2037h1v1h-1zM57%2037h1v1h-1zM67%2037h1v1h-1zM68%2037h1v1h-1zM75%2037h1v1h-1zM85%2037h1v1h-1zM87%2037h1v1h-1zM93%2037h1v1h-1zM95%2037h1v1h-1zM2%2038h1v1h-1zM5%2038h1v1h-1zM8%2038h1v1h-1zM10%2038h1v1h-1zM16%2038h1v1h-1zM21%2038h1v1h-1zM25%2038h1v1h-1zM28%2038h1v1h-1zM35%2038h1v1h-1zM36%2038h1v1h-1zM43%2038h1v1h-1zM45%2038h1v1h-1zM56%2038h1v1h-1zM66%2038h1v1h-1zM67%2038h1v1h-1zM84%2038h1v1h-1zM7%2039h1v1h-1zM8%2039h1v1h-1zM10%2039h1v1h-1zM25%2039h1v1h-1zM31%2039h1v1h-1zM37%2039h1v1h-1zM38%2039h1v1h-1zM46%2039h1v1h-1zM53%2039h1v1h-1zM60%2039h1v1h-1zM79%2039h1v1h-1zM80%2039h1v1h-1zM82%2039h1v1h-1zM83%2039h1v1h-1zM7%2040h1v1h-1zM14%2040h1v1h-1zM16%2040h1v1h-1zM18%2040h1v1h-1zM19%2040h1v1h-1zM32%2040h1v1h-1zM41%2040h1v1h-1zM44%2040h1v1h-1zM53%2040h1v1h-1zM76%2040h1v1h-1zM81%2040h1v1h-1zM83%2040h1v1h-1zM88%2040h1v1h-1zM94%2040h1v1h-1zM95%2040h1v1h-1zM1%2041h1v1h-1zM3%2041h1v1h-1zM12%2041h1v1h-1zM16%2041h1v1h-1zM26%2041h1v1h-1zM31%2041h1v1h-1zM35%2041h1v1h-1zM44%2041h1v1h-1zM59%2041h1v1h-1zM61%2041h1v1h-1zM68%2041h1v1h-1zM69%2041h1v1h-1zM73%2041h1v1h-1zM75%2041h1v1h-1zM86%2041h1v1h-1zM90%2041h1v1h-1zM91%2041h1v1h-1zM6%2042h1v1h-1zM11%2042h1v1h-1zM12%2042h1v1h-1zM15%2042h1v1h-1zM20%2042h1v1h-1zM23%2042h1v1h-1zM25%2042h1v1h-1zM41%2042h1v1h-1zM47%2042h1v1h-1zM56%2042h1v1h-1zM76%2042h1v1h-1zM77%2042h1v1h-1zM78%2042h1v1h-1zM79%2042h1v1h-1zM88%2042h1v1h-1zM8%2043h1v1h-1zM9%2043h1v1h-1zM21%2043h1v1h-1zM43%2043h1v1h-1zM44%2043h1v1h-1zM49%2043h1v1h-1zM51%2043h1v1h-1zM55%2043h1v1h-1zM57%2043h1v1h-1zM60%2043h1v1h-1zM65%2043h1v1h-1zM70%2043h1v1h-1zM72%2043h1v1h-1zM73%2043h1v1h-1zM84%2043h1v1h-1zM92%2043h1v1h-1zM95%2043h1v1h-1zM0%2044h1v1h-1zM1%2044h1v1h-1zM2%2044h1v1h-1zM3%2044h1v1h-1zM8%2044h1v1h-1zM17%2044h1v1h-1zM22%2044h1v1h-1zM34%2044h1v1h-1zM42%2044h1v1h-1zM48%2044h1v1h-1zM55%2044h1v1h-1zM67%2044h1v1h-1zM68%2044h1v1h-1zM70%2044h1v1h-1zM76%2044h1v1h-1zM78%2044h1v1h-1zM83%2044h1v1h-1zM87%2044h1v1h-1zM89%2044h1v1h-1zM91%2044h1v1h-1zM4%2045h1v1h-1zM6%2045h1v1h-1zM9%2045h1v1h-1zM13%2045h1v1h-1zM20%2045h1v1h-1zM25%2045h1v1h-1zM28%2045h1v1h-1zM36%2045h1v1h-1zM46%2045h1v1h-1zM56%2045h1v1h-1zM60%2045h1v1h-1zM64%2045h1v1h-1zM66%2045h1v1h-1zM73%2045h1v1h-1zM75%2045h1v1h-1zM76%2045h1v1h-1zM77%2045h1v1h-1zM90%2045h1v1h-1zM92%2045h1v1h-1zM23%2046h1v1h-1zM26%2046h1v1h-1zM33%2046h1v1h-1zM48%2046h1v1h-1zM57%2046h1v1h-1zM68%2046h1v1h-1zM74%2046h1v1h-1zM79%2046h1v1h-1zM83%2046h1v1h-1zM85%2046h1v1h-1zM87%2046h1v1h-1zM92%2046h1v1h-1zM8%2047h1v1h-1zM10%2047h1v1h-1zM28%2047h1v1h-1zM38%2047h1v1h-1zM59%2047h1v1h-1zM66%2047h1v1h-1zM77%2047h1v1h-1zM85%2047h1v1h-1zM87%2047h1v1h-1zM0%2048h1v1h-1zM5%2048h1v1h-1zM7%2048h1v1h-1zM10%2048h1v1h-1zM16%2048h1v1h-1zM21%2048h1v1h-1zM22%2048h1v1h-1zM34%2048h1v1h-1zM37%2048h1v1h-1zM45%2048h1v1h-1zM52%2048h1v1h-1zM53%2048h1v1h-1zM55%2048h1v1h-1zM61%2048h1v1h-1zM63%2048h1v1h-1zM70%2048h1v1h-1zM71%2048h1v1h-1zM83%2048h1v1h-1zM85%2048h1v1h-1zM87%2048h1v1h-1zM89%2048h1v1h-1zM2%2049h1v1h-1zM4%2049h1v1h-1zM8%2049h1v1h-1zM9%2049h1v1h-1zM10%2049h1v1h-1zM12%2049h1v1h-1zM22%2049h1v1h-1zM27%2049h1v1h-1zM57%2049h1v1h-1zM59%2049h1v1h-1zM62%2049h1v1h-1zM66%2049h1v1h-1zM72%2049h1v1h-1zM73%2049h1v1h-1zM81%2049h1v1h-1zM90%2049h1v1h-1zM0%2050h1v1h-1zM18%2050h1v1h-1zM20%2050h1v1h-1zM25%2050h1v1h-1zM28%2050h1v1h-1zM34%2050h1v1h-1zM38%2050h1v1h-1zM40%2050h1v1h-1zM42%2050h1v1h-1zM52%2050h1v1h-1zM53%2050h1v1h-1zM62%2050h1v1h-1zM67%2050h1v1h-1zM71%2050h1v1h-1zM3%2051h1v1h-1zM6%2051h1v1h-1zM7%2051h1v1h-1zM11%2051h1v1h-1zM16%2051h1v1h-1zM22%2051h1v1h-1zM23%2051h1v1h-1zM32%2051h1v1h-1zM37%2051h1v1h-1zM45%2051h1v1h-1zM51%2051h1v1h-1zM66%2051h1v1h-1zM70%2051h1v1h-1zM84%2051h1v1h-1zM10%2052h1v1h-1zM23%2052h1v1h-1zM25%2052h1v1h-1zM40%2052h1v1h-1zM54%2052h1v1h-1zM60%2052h1v1h-1zM68%2052h1v1h-1zM71%2052h1v1h-1zM77%2052h1v1h-1zM78%2052h1v1h-1zM80%2052h1v1h-1zM89%2052h1v1h-1zM92%2052h1v1h-1zM95%2052h1v1h-1zM2%2053h1v1h-1zM6%2053h1v1h-1zM9%2053h1v1h-1zM11%2053h1v1h-1zM13%2053h1v1h-1zM15%2053h1v1h-1zM16%2053h1v1h-1zM30%2053h1v1h-1zM36%2053h1v1h-1zM40%2053h1v1h-1zM42%2053h1v1h-1zM44%2053h1v1h-1zM46%2053h1v1h-1zM54%2053h1v1h-1zM55%2053h1v1h-1zM80%2053h1v1h-1zM87%2053h1v1h-1zM90%2053h1v1h-1zM3%2054h1v1h-1zM6%2054h1v1h-1zM8%2054h1v1h-1zM10%2054h1v1h-1zM22%2054h1v1h-1zM29%2054h1v1h-1zM30%2054h1v1h-1zM34%2054h1v1h-1zM39%2054h1v1h-1zM40%2054h1v1h-1zM41%2054h1v1h-1zM56%2054h1v1h-1zM58%2054h1v1h-1zM67%2054h1v1h-1zM73%2054h1v1h-1zM76%2054h1v1h-1zM77%2054h1v1h-1zM78%2054h1v1h-1zM83%2054h1v1h-1zM87%2054h1v1h-1zM89%2054h1v1h-1zM1%2055h1v1h-1zM10%2055h1v1h-1zM12%2055h1v1h-1zM28%2055h1v1h-1zM29%2055h1v1h-1zM32%2055h1v1h-1zM35%2055h1v1h-1zM40%2055h1v1h-1zM41%2055h1v1h-1zM42%2055h1v1h-1zM49%2055h1v1h-1zM54%2055h1v1h-1zM56%2055h1v1h-1zM62%2055h1v1h-1zM64%2055h1v1h-1zM69%2055h1v1h-1zM83%2055h1v1h-1zM95%2055h1v1h-1zM1%2056h1v1h-1zM9%2056h1v1h-1zM10%2056h1v1h-1zM21%2056h1v1h-1zM25%2056h1v1h-1zM26%2056h1v1h-1zM28%2056h1v1h-1zM41%2056h1v1h-1zM51%2056h1v1h-1zM56%2056h1v1h-1zM61%2056h1v1h-1zM73%2056h1v1h-1zM81%2056h1v1h-1zM83%2056h1v1h-1zM85%2056h1v1h-1zM88%2056h1v1h-1zM1%2057h1v1h-1zM21%2057h1v1h-1zM22%2057h1v1h-1zM28%2057h1v1h-1zM29%2057h1v1h-1zM38%2057h1v1h-1zM47%2057h1v1h-1zM48%2057h1v1h-1zM50%2057h1v1h-1zM62%2057h1v1h-1zM67%2057h1v1h-1zM69%2057h1v1h-1zM73%2057h1v1h-1zM78%2057h1v1h-1zM80%2057h1v1h-1zM4%2058h1v1h-1zM15%2058h1v1h-1zM22%2058h1v1h-1zM26%2058h1v1h-1zM32%2058h1v1h-1zM33%2058h1v1h-1zM43%2058h1v1h-1zM51%2058h1v1h-1zM69%2058h1v1h-1zM75%2058h1v1h-1zM76%2058h1v1h-1zM82%2058h1v1h-1zM88%2058h1v1h-1zM29%2059h1v1h-1zM30%2059h1v1h-1zM32%2059h1v1h-1zM33%2059h1v1h-1zM36%2059h1v1h-1zM38%2059h1v1h-1zM41%2059h1v1h-1zM55%2059h1v1h-1zM66%2059h1v1h-1zM67%2059h1v1h-1zM68%2059h1v1h-1zM76%2059h1v1h-1zM77%2059h1v1h-1zM79%2059h1v1h-1zM80%2059h1v1h-1zM83%2059h1v1h-1zM85%2059h1v1h-1zM3%2060h1v1h-1zM8%2060h1v1h-1zM10%2060h1v1h-1zM11%2060h1v1h-1zM31%2060h1v1h-1zM39%2060h1v1h-1zM43%2060h1v1h-1zM79%2060h1v1h-1zM85%2060h1v1h-1zM89%2060h1v1h-1zM14%2061h1v1h-1zM15%2061h1v1h-1zM22%2061h1v1h-1zM24%2061h1v1h-1zM28%2061h1v1h-1zM34%2061h1v1h-1zM49%2061h1v1h-1zM59%2061h1v1h-1zM60%2061h1v1h-1zM76%2061h1v1h-1zM89%2061h1v1h-1zM1%2062h1v1h-1zM2%2062h1v1h-1zM4%2062h1v1h-1zM7%2062h1v1h-1zM8%2062h1v1h-1zM9%2062h1v1h-1zM17%2062h1v1h-1zM30%2062h1v1h-1zM60%2062h1v1h-1zM90%2062h1v1h-1zM93%2062h1v1h-1zM8%2063h1v1h-1zM12%2063h1v1h-1zM13%2063h1v1h-1zM23%2063h1v1h-1zM27%2063h1v1h-1zM28%2063h1v1h-1zM29%2063h1v1h-1zM30%2063h1v1h-1zM34%2063h1v1h-1zM36%2063h1v1h-1zM39%2063h1v1h-1zM45%2063h1v1h-1zM59%2063h1v1h-1zM76%2063h1v1h-1zM95%2063h1v1h-1zM6%2064h1v1h-1zM22%2064h1v1h-1zM30%2064h1v1h-1zM47%2064h1v1h-1zM51%2064h1v1h-1zM54%2064h1v1h-1zM58%2064h1v1h-1zM65%2064h1v1h-1zM67%2064h1v1h-1zM69%2064h1v1h-1zM87%2064h1v1h-1zM89%2064h1v1h-1zM4%2065h1v1h-1zM13%2065h1v1h-1zM17%2065h1v1h-1zM22%2065h1v1h-1zM23%2065h1v1h-1zM27%2065h1v1h-1zM35%2065h1v1h-1zM38%2065h1v1h-1zM41%2065h1v1h-1zM48%2065h1v1h-1zM50%2065h1v1h-1zM52%2065h1v1h-1zM55%2065h1v1h-1zM59%2065h1v1h-1zM61%2065h1v1h-1zM72%2065h1v1h-1zM77%2065h1v1h-1zM80%2065h1v1h-1zM90%2065h1v1h-1zM91%2065h1v1h-1zM4%2066h1v1h-1zM11%2066h1v1h-1zM19%2066h1v1h-1zM25%2066h1v1h-1zM29%2066h1v1h-1zM37%2066h1v1h-1zM46%2066h1v1h-1zM51%2066h1v1h-1zM54%2066h1v1h-1zM56%2066h1v1h-1zM63%2066h1v1h-1zM73%2066h1v1h-1zM77%2066h1v1h-1zM82%2066h1v1h-1zM84%2066h1v1h-1zM92%2066h1v1h-1zM0%2067h1v1h-1zM4%2067h1v1h-1zM12%2067h1v1h-1zM17%2067h1v1h-1zM20%2067h1v1h-1zM23%2067h1v1h-1zM24%2067h1v1h-1zM26%2067h1v1h-1zM31%2067h1v1h-1zM33%2067h1v1h-1zM50%2067h1v1h-1zM53%2067h1v1h-1zM55%2067h1v1h-1zM66%2067h1v1h-1zM71%2067h1v1h-1zM76%2067h1v1h-1zM79%2067h1v1h-1zM80%2067h1v1h-1zM83%2067h1v1h-1zM87%2067h1v1h-1zM89%2067h1v1h-1zM91%2067h1v1h-1zM0%2068h1v1h-1zM7%2068h1v1h-1zM17%2068h1v1h-1zM29%2068h1v1h-1zM39%2068h1v1h-1zM42%2068h1v1h-1zM51%2068h1v1h-1zM86%2068h1v1h-1zM1%2069h1v1h-1zM6%2069h1v1h-1zM12%2069h1v1h-1zM13%2069h1v1h-1zM24%2069h1v1h-1zM29%2069h1v1h-1zM32%2069h1v1h-1zM33%2069h1v1h-1zM37%2069h1v1h-1zM38%2069h1v1h-1zM39%2069h1v1h-1zM53%2069h1v1h-1zM59%2069h1v1h-1zM60%2069h1v1h-1zM61%2069h1v1h-1zM64%2069h1v1h-1zM65%2069h1v1h-1zM67%2069h1v1h-1zM69%2069h1v1h-1zM72%2069h1v1h-1zM78%2069h1v1h-1zM79%2069h1v1h-1zM85%2069h1v1h-1zM1%2070h1v1h-1zM2%2070h1v1h-1zM13%2070h1v1h-1zM15%2070h1v1h-1zM17%2070h1v1h-1zM18%2070h1v1h-1zM30%2070h1v1h-1zM32%2070h1v1h-1zM35%2070h1v1h-1zM51%2070h1v1h-1zM55%2070h1v1h-1zM62%2070h1v1h-1zM77%2070h1v1h-1zM84%2070h1v1h-1zM87%2070h1v1h-1zM89%2070h1v1h-1zM8%2071h1v1h-1zM18%2071h1v1h-1zM19%2071h1v1h-1zM22%2071h1v1h-1zM24%2071h1v1h-1zM28%2071h1v1h-1zM31%2071h1v1h-1zM33%2071h1v1h-1zM36%2071h1v1h-1zM37%2071h1v1h-1zM51%2071h1v1h-1zM57%2071h1v1h-1zM58%2071h1v1h-1zM59%2071h1v1h-1zM60%2071h1v1h-1zM63%2071h1v1h-1zM64%2071h1v1h-1zM67%2071h1v1h-1zM72%2071h1v1h-1zM74%2071h1v1h-1zM75%2071h1v1h-1zM76%2071h1v1h-1zM85%2071h1v1h-1zM87%2071h1v1h-1zM2%2072h1v1h-1zM4%2072h1v1h-1zM5%2072h1v1h-1zM14%2072h1v1h-1zM19%2072h1v1h-1zM26%2072h1v1h-1zM27%2072h1v1h-1zM33%2072h1v1h-1zM43%2072h1v1h-1zM47%2072h1v1h-1zM48%2072h1v1h-1zM49%2072h1v1h-1zM51%2072h1v1h-1zM56%2072h1v1h-1zM61%2072h1v1h-1zM73%2072h1v1h-1zM78%2072h1v1h-1zM79%2072h1v1h-1zM81%2072h1v1h-1zM86%2072h1v1h-1zM95%2072h1v1h-1zM4%2073h1v1h-1zM7%2073h1v1h-1zM16%2073h1v1h-1zM24%2073h1v1h-1zM30%2073h1v1h-1zM36%2073h1v1h-1zM39%2073h1v1h-1zM41%2073h1v1h-1zM52%2073h1v1h-1zM53%2073h1v1h-1zM56%2073h1v1h-1zM61%2073h1v1h-1zM63%2073h1v1h-1zM64%2073h1v1h-1zM71%2073h1v1h-1zM79%2073h1v1h-1zM94%2073h1v1h-1zM11%2074h1v1h-1zM19%2074h1v1h-1zM20%2074h1v1h-1zM34%2074h1v1h-1zM36%2074h1v1h-1zM52%2074h1v1h-1zM54%2074h1v1h-1zM64%2074h1v1h-1zM68%2074h1v1h-1zM71%2074h1v1h-1zM79%2074h1v1h-1zM86%2074h1v1h-1zM89%2074h1v1h-1zM91%2074h1v1h-1zM92%2074h1v1h-1zM7%2075h1v1h-1zM19%2075h1v1h-1zM21%2075h1v1h-1zM28%2075h1v1h-1zM36%2075h1v1h-1zM38%2075h1v1h-1zM53%2075h1v1h-1zM55%2075h1v1h-1zM56%2075h1v1h-1zM60%2075h1v1h-1zM61%2075h1v1h-1zM68%2075h1v1h-1zM70%2075h1v1h-1zM71%2075h1v1h-1zM75%2075h1v1h-1zM88%2075h1v1h-1zM89%2075h1v1h-1zM92%2075h1v1h-1zM2%2076h1v1h-1zM10%2076h1v1h-1zM11%2076h1v1h-1zM23%2076h1v1h-1zM25%2076h1v1h-1zM29%2076h1v1h-1zM37%2076h1v1h-1zM38%2076h1v1h-1zM41%2076h1v1h-1zM52%2076h1v1h-1zM54%2076h1v1h-1zM64%2076h1v1h-1zM66%2076h1v1h-1zM87%2076h1v1h-1zM92%2076h1v1h-1zM7%2077h1v1h-1zM9%2077h1v1h-1zM14%2077h1v1h-1zM20%2077h1v1h-1zM35%2077h1v1h-1zM40%2077h1v1h-1zM44%2077h1v1h-1zM45%2077h1v1h-1zM50%2077h1v1h-1zM51%2077h1v1h-1zM57%2077h1v1h-1zM59%2077h1v1h-1zM63%2077h1v1h-1zM92%2077h1v1h-1zM8%2078h1v1h-1zM9%2078h1v1h-1zM10%2078h1v1h-1zM29%2078h1v1h-1zM40%2078h1v1h-1zM48%2078h1v1h-1zM52%2078h1v1h-1zM62%2078h1v1h-1zM71%2078h1v1h-1zM82%2078h1v1h-1zM20%2079h1v1h-1zM23%2079h1v1h-1zM27%2079h1v1h-1zM29%2079h1v1h-1zM40%2079h1v1h-1zM46%2079h1v1h-1zM51%2079h1v1h-1zM53%2079h1v1h-1zM54%2079h1v1h-1zM57%2079h1v1h-1zM58%2079h1v1h-1zM61%2079h1v1h-1zM63%2079h1v1h-1zM69%2079h1v1h-1zM74%2079h1v1h-1zM75%2079h1v1h-1zM79%2079h1v1h-1zM87%2079h1v1h-1zM0%2080h1v1h-1zM8%2080h1v1h-1zM23%2080h1v1h-1zM53%2080h1v1h-1zM57%2080h1v1h-1zM58%2080h1v1h-1zM69%2080h1v1h-1zM73%2080h1v1h-1zM78%2080h1v1h-1zM84%2080h1v1h-1zM93%2080h1v1h-1zM0%2081h1v1h-1zM3%2081h1v1h-1zM4%2081h1v1h-1zM26%2081h1v1h-1zM39%2081h1v1h-1zM40%2081h1v1h-1zM48%2081h1v1h-1zM60%2081h1v1h-1zM62%2081h1v1h-1zM63%2081h1v1h-1zM64%2081h1v1h-1zM66%2081h1v1h-1zM69%2081h1v1h-1zM72%2081h1v1h-1zM73%2081h1v1h-1zM74%2081h1v1h-1zM75%2081h1v1h-1zM79%2081h1v1h-1zM86%2081h1v1h-1zM88%2081h1v1h-1zM0%2082h1v1h-1zM2%2082h1v1h-1zM12%2082h1v1h-1zM15%2082h1v1h-1zM16%2082h1v1h-1zM17%2082h1v1h-1zM19%2082h1v1h-1zM21%2082h1v1h-1zM22%2082h1v1h-1zM28%2082h1v1h-1zM35%2082h1v1h-1zM49%2082h1v1h-1zM55%2082h1v1h-1zM63%2082h1v1h-1zM65%2082h1v1h-1zM69%2082h1v1h-1zM76%2082h1v1h-1zM79%2082h1v1h-1zM86%2082h1v1h-1zM9%2083h1v1h-1zM23%2083h1v1h-1zM33%2083h1v1h-1zM48%2083h1v1h-1zM59%2083h1v1h-1zM63%2083h1v1h-1zM65%2083h1v1h-1zM69%2083h1v1h-1zM71%2083h1v1h-1zM75%2083h1v1h-1zM9%2084h1v1h-1zM10%2084h1v1h-1zM11%2084h1v1h-1zM25%2084h1v1h-1zM29%2084h1v1h-1zM40%2084h1v1h-1zM41%2084h1v1h-1zM42%2084h1v1h-1zM44%2084h1v1h-1zM47%2084h1v1h-1zM48%2084h1v1h-1zM52%2084h1v1h-1zM64%2084h1v1h-1zM68%2084h1v1h-1zM69%2084h1v1h-1zM73%2084h1v1h-1zM83%2084h1v1h-1zM16%2085h1v1h-1zM19%2085h1v1h-1zM23%2085h1v1h-1zM24%2085h1v1h-1zM28%2085h1v1h-1zM34%2085h1v1h-1zM43%2085h1v1h-1zM56%2085h1v1h-1zM57%2085h1v1h-1zM71%2085h1v1h-1zM73%2085h1v1h-1zM75%2085h1v1h-1zM79%2085h1v1h-1zM84%2085h1v1h-1zM87%2085h1v1h-1zM88%2085h1v1h-1zM89%2085h1v1h-1zM91%2085h1v1h-1zM92%2085h1v1h-1zM0%2086h1v1h-1zM1%2086h1v1h-1zM8%2086h1v1h-1zM19%2086h1v1h-1zM20%2086h1v1h-1zM35%2086h1v1h-1zM44%2086h1v1h-1zM49%2086h1v1h-1zM56%2086h1v1h-1zM64%2086h1v1h-1zM70%2086h1v1h-1zM83%2086h1v1h-1zM87%2086h1v1h-1zM94%2086h1v1h-1zM2%2087h1v1h-1zM6%2087h1v1h-1zM12%2087h1v1h-1zM15%2087h1v1h-1zM17%2087h1v1h-1zM34%2087h1v1h-1zM38%2087h1v1h-1zM40%2087h1v1h-1zM41%2087h1v1h-1zM54%2087h1v1h-1zM55%2087h1v1h-1zM63%2087h1v1h-1zM68%2087h1v1h-1zM74%2087h1v1h-1zM77%2087h1v1h-1zM91%2087h1v1h-1zM5%2088h1v1h-1zM6%2088h1v1h-1zM7%2088h1v1h-1zM8%2088h1v1h-1zM19%2088h1v1h-1zM22%2088h1v1h-1zM26%2088h1v1h-1zM34%2088h1v1h-1zM42%2088h1v1h-1zM45%2088h1v1h-1zM48%2088h1v1h-1zM50%2088h1v1h-1zM62%2088h1v1h-1zM70%2088h1v1h-1zM72%2088h1v1h-1zM7%2089h1v1h-1zM19%2089h1v1h-1zM42%2089h1v1h-1zM43%2089h1v1h-1zM54%2089h1v1h-1zM56%2089h1v1h-1zM62%2089h1v1h-1zM67%2089h1v1h-1zM69%2089h1v1h-1zM73%2089h1v1h-1zM79%2089h1v1h-1zM84%2089h1v1h-1zM90%2089h1v1h-1zM12%2090h1v1h-1zM13%2090h1v1h-1zM20%2090h1v1h-1zM27%2090h1v1h-1zM39%2090h1v1h-1zM46%2090h1v1h-1zM47%2090h1v1h-1zM54%2090h1v1h-1zM55%2090h1v1h-1zM66%2090h1v1h-1zM74%2090h1v1h-1zM81%2090h1v1h-1zM82%2090h1v1h-1zM83%2090h1v1h-1zM85%2090h1v1h-1zM94%2090h1v1h-1zM2%2091h1v1h-1zM5%2091h1v1h-1zM15%2091h1v1h-1zM16%2091h1v1h-1zM20%2091h1v1h-1zM23%2091h1v1h-1zM26%2091h1v1h-1zM28%2091h1v1h-1zM29%2091h1v1h-1zM32%2091h1v1h-1zM37%2091h1v1h-1zM45%2091h1v1h-1zM50%2091h1v1h-1zM71%2091h1v1h-1zM77%2091h1v1h-1zM81%2091h1v1h-1zM87%2091h1v1h-1zM3%2092h1v1h-1zM4%2092h1v1h-1zM13%2092h1v1h-1zM17%2092h1v1h-1zM22%2092h1v1h-1zM23%2092h1v1h-1zM27%2092h1v1h-1zM37%2092h1v1h-1zM43%2092h1v1h-1zM56%2092h1v1h-1zM70%2092h1v1h-1zM72%2092h1v1h-1zM74%2092h1v1h-1zM77%2092h1v1h-1zM78%2092h1v1h-1zM84%2092h1v1h-1zM16%2093h1v1h-1zM20%2093h1v1h-1zM24%2093h1v1h-1zM27%2093h1v1h-1zM36%2093h1v1h-1zM37%2093h1v1h-1zM39%2093h1v1h-1zM41%2093h1v1h-1zM46%2093h1v1h-1zM47%2093h1v1h-1zM57%2093h1v1h-1zM65%2093h1v1h-1zM66%2093h1v1h-1zM68%2093h1v1h-1zM74%2093h1v1h-1zM89%2093h1v1h-1zM93%2093h1v1h-1zM2%2094h1v1h-1zM14%2094h1v1h-1zM27%2094h1v1h-1zM52%2094h1v1h-1zM55%2094h1v1h-1zM58%2094h1v1h-1zM67%2094h1v1h-1zM68%2094h1v1h-1zM72%2094h1v1h-1zM84%2094h1v1h-1zM85%2094h1v1h-1zM0%2095h1v1h-1zM4%2095h1v1h-1zM9%2095h1v1h-1zM29%2095h1v1h-1zM31%2095h1v1h-1zM34%2095h1v1h-1zM36%2095h1v1h-1zM38%2095h1v1h-1zM40%2095h1v1h-1zM46%2095h1v1h-1zM50%2095h1v1h-1zM53%2095h1v1h-1zM58%2095h1v1h-1zM75%2095h1v1h-1zM81%2095h1v1h-1zM82%2095h1v1h-1zM89%2095h1v1h-1zM95%2095h1v1h-1z%22%2F%3E%3Cpath%20fill%3D%22%23fff%22%20opacity%3D%22.26%22%20d%3D%22M0%200h1v1h-1zM1%200h1v1h-1zM3%200h1v1h-1zM4%200h1v1h-1zM18%200h1v1h-1zM30%200h1v1h-1zM34%200h1v1h-1zM36%200h1v1h-1zM43%200h1v1h-1zM49%200h1v1h-1zM50%200h1v1h-1zM51%200h1v1h-1zM56%200h1v1h-1zM70%200h1v1h-1zM76%200h1v1h-1zM78%200h1v1h-1zM85%200h1v1h-1zM89%200h1v1h-1zM92%200h1v1h-1zM5%201h1v1h-1zM6%201h1v1h-1zM8%201h1v1h-1zM13%201h1v1h-1zM24%201h1v1h-1zM32%201h1v1h-1zM33%201h1v1h-1zM35%201h1v1h-1zM38%201h1v1h-1zM44%201h1v1h-1zM45%201h1v1h-1zM47%201h1v1h-1zM64%201h1v1h-1zM66%201h1v1h-1zM84%201h1v1h-1zM86%201h1v1h-1zM88%201h1v1h-1zM91%201h1v1h-1zM92%201h1v1h-1zM0%202h1v1h-1zM5%202h1v1h-1zM22%202h1v1h-1zM25%202h1v1h-1zM36%202h1v1h-1zM44%202h1v1h-1zM49%202h1v1h-1zM66%202h1v1h-1zM82%202h1v1h-1zM84%202h1v1h-1zM87%202h1v1h-1zM89%202h1v1h-1zM92%202h1v1h-1zM3%203h1v1h-1zM5%203h1v1h-1zM21%203h1v1h-1zM23%203h1v1h-1zM27%203h1v1h-1zM28%203h1v1h-1zM31%203h1v1h-1zM32%203h1v1h-1zM33%203h1v1h-1zM52%203h1v1h-1zM60%203h1v1h-1zM71%203h1v1h-1zM75%203h1v1h-1zM78%203h1v1h-1zM81%203h1v1h-1zM82%203h1v1h-1zM85%203h1v1h-1zM91%203h1v1h-1zM16%204h1v1h-1zM21%204h1v1h-1zM26%204h1v1h-1zM29%204h1v1h-1zM31%204h1v1h-1zM34%204h1v1h-1zM58%204h1v1h-1zM61%204h1v1h-1zM65%204h1v1h-1zM71%204h1v1h-1zM77%204h1v1h-1zM79%204h1v1h-1zM84%204h1v1h-1zM90%204h1v1h-1zM9%205h1v1h-1zM10%205h1v1h-1zM11%205h1v1h-1zM12%205h1v1h-1zM16%205h1v1h-1zM30%205h1v1h-1zM39%205h1v1h-1zM40%205h1v1h-1zM54%205h1v1h-1zM58%205h1v1h-1zM64%205h1v1h-1zM65%205h1v1h-1zM66%205h1v1h-1zM69%205h1v1h-1zM71%205h1v1h-1zM72%205h1v1h-1zM74%205h1v1h-1zM78%205h1v1h-1zM79%205h1v1h-1zM82%205h1v1h-1zM83%205h1v1h-1zM85%205h1v1h-1zM86%205h1v1h-1zM2%206h1v1h-1zM6%206h1v1h-1zM7%206h1v1h-1zM8%206h1v1h-1zM17%206h1v1h-1zM19%206h1v1h-1zM24%206h1v1h-1zM31%206h1v1h-1zM35%206h1v1h-1zM40%206h1v1h-1zM42%206h1v1h-1zM44%206h1v1h-1zM48%206h1v1h-1zM56%206h1v1h-1zM58%206h1v1h-1zM71%206h1v1h-1zM72%206h1v1h-1zM75%206h1v1h-1zM76%206h1v1h-1zM85%206h1v1h-1zM92%206h1v1h-1zM94%206h1v1h-1zM0%207h1v1h-1zM18%207h1v1h-1zM24%207h1v1h-1zM26%207h1v1h-1zM27%207h1v1h-1zM28%207h1v1h-1zM31%207h1v1h-1zM33%207h1v1h-1zM37%207h1v1h-1zM40%207h1v1h-1zM49%207h1v1h-1zM54%207h1v1h-1zM55%207h1v1h-1zM66%207h1v1h-1zM68%207h1v1h-1zM73%207h1v1h-1zM79%207h1v1h-1zM87%207h1v1h-1zM3%208h1v1h-1zM9%208h1v1h-1zM13%208h1v1h-1zM14%208h1v1h-1zM15%208h1v1h-1zM17%208h1v1h-1zM22%208h1v1h-1zM31%208h1v1h-1zM50%208h1v1h-1zM54%208h1v1h-1zM56%208h1v1h-1zM62%208h1v1h-1zM63%208h1v1h-1zM72%208h1v1h-1zM77%208h1v1h-1zM80%208h1v1h-1zM94%208h1v1h-1zM4%209h1v1h-1zM12%209h1v1h-1zM18%209h1v1h-1zM21%209h1v1h-1zM23%209h1v1h-1zM27%209h1v1h-1zM38%209h1v1h-1zM50%209h1v1h-1zM55%209h1v1h-1zM59%209h1v1h-1zM60%209h1v1h-1zM87%209h1v1h-1zM90%209h1v1h-1zM94%209h1v1h-1zM10%2010h1v1h-1zM11%2010h1v1h-1zM13%2010h1v1h-1zM28%2010h1v1h-1zM51%2010h1v1h-1zM57%2010h1v1h-1zM59%2010h1v1h-1zM65%2010h1v1h-1zM76%2010h1v1h-1zM85%2010h1v1h-1zM91%2010h1v1h-1zM4%2011h1v1h-1zM6%2011h1v1h-1zM8%2011h1v1h-1zM11%2011h1v1h-1zM13%2011h1v1h-1zM20%2011h1v1h-1zM22%2011h1v1h-1zM25%2011h1v1h-1zM29%2011h1v1h-1zM35%2011h1v1h-1zM42%2011h1v1h-1zM46%2011h1v1h-1zM63%2011h1v1h-1zM64%2011h1v1h-1zM65%2011h1v1h-1zM70%2011h1v1h-1zM72%2011h1v1h-1zM83%2011h1v1h-1zM86%2011h1v1h-1zM94%2011h1v1h-1zM95%2011h1v1h-1zM2%2012h1v1h-1zM6%2012h1v1h-1zM8%2012h1v1h-1zM18%2012h1v1h-1zM19%2012h1v1h-1zM26%2012h1v1h-1zM30%2012h1v1h-1zM33%2012h1v1h-1zM63%2012h1v1h-1zM64%2012h1v1h-1zM67%2012h1v1h-1zM83%2012h1v1h-1zM86%2012h1v1h-1zM87%2012h1v1h-1zM90%2012h1v1h-1zM8%2013h1v1h-1zM20%2013h1v1h-1zM24%2013h1v1h-1zM27%2013h1v1h-1zM30%2013h1v1h-1zM38%2013h1v1h-1zM39%2013h1v1h-1zM51%2013h1v1h-1zM53%2013h1v1h-1zM65%2013h1v1h-1zM68%2013h1v1h-1zM76%2013h1v1h-1zM80%2013h1v1h-1zM88%2013h1v1h-1zM94%2013h1v1h-1zM3%2014h1v1h-1zM17%2014h1v1h-1zM35%2014h1v1h-1zM39%2014h1v1h-1zM41%2014h1v1h-1zM45%2014h1v1h-1zM46%2014h1v1h-1zM53%2014h1v1h-1zM66%2014h1v1h-1zM70%2014h1v1h-1zM71%2014h1v1h-1zM73%2014h1v1h-1zM78%2014h1v1h-1zM93%2014h1v1h-1zM5%2015h1v1h-1zM9%2015h1v1h-1zM17%2015h1v1h-1zM23%2015h1v1h-1zM28%2015h1v1h-1zM31%2015h1v1h-1zM40%2015h1v1h-1zM48%2015h1v1h-1zM52%2015h1v1h-1zM59%2015h1v1h-1zM63%2015h1v1h-1zM64%2015h1v1h-1zM67%2015h1v1h-1zM73%2015h1v1h-1zM74%2015h1v1h-1zM77%2015h1v1h-1zM87%2015h1v1h-1zM95%2015h1v1h-1zM0%2016h1v1h-1zM1%2016h1v1h-1zM2%2016h1v1h-1zM4%2016h1v1h-1zM5%2016h1v1h-1zM11%2016h1v1h-1zM12%2016h1v1h-1zM14%2016h1v1h-1zM16%2016h1v1h-1zM19%2016h1v1h-1zM20%2016h1v1h-1zM24%2016h1v1h-1zM26%2016h1v1h-1zM32%2016h1v1h-1zM38%2016h1v1h-1zM39%2016h1v1h-1zM42%2016h1v1h-1zM51%2016h1v1h-1zM53%2016h1v1h-1zM63%2016h1v1h-1zM67%2016h1v1h-1zM69%2016h1v1h-1zM71%2016h1v1h-1zM72%2016h1v1h-1zM75%2016h1v1h-1zM94%2016h1v1h-1zM2%2017h1v1h-1zM6%2017h1v1h-1zM9%2017h1v1h-1zM10%2017h1v1h-1zM13%2017h1v1h-1zM20%2017h1v1h-1zM23%2017h1v1h-1zM33%2017h1v1h-1zM37%2017h1v1h-1zM40%2017h1v1h-1zM46%2017h1v1h-1zM55%2017h1v1h-1zM60%2017h1v1h-1zM69%2017h1v1h-1zM71%2017h1v1h-1zM73%2017h1v1h-1zM79%2017h1v1h-1zM5%2018h1v1h-1zM9%2018h1v1h-1zM18%2018h1v1h-1zM20%2018h1v1h-1zM26%2018h1v1h-1zM35%2018h1v1h-1zM39%2018h1v1h-1zM43%2018h1v1h-1zM45%2018h1v1h-1zM46%2018h1v1h-1zM53%2018h1v1h-1zM56%2018h1v1h-1zM59%2018h1v1h-1zM61%2018h1v1h-1zM75%2018h1v1h-1zM76%2018h1v1h-1zM80%2018h1v1h-1zM85%2018h1v1h-1zM87%2018h1v1h-1zM88%2018h1v1h-1zM89%2018h1v1h-1zM92%2018h1v1h-1zM94%2018h1v1h-1zM2%2019h1v1h-1zM18%2019h1v1h-1zM20%2019h1v1h-1zM24%2019h1v1h-1zM25%2019h1v1h-1zM44%2019h1v1h-1zM54%2019h1v1h-1zM57%2019h1v1h-1zM60%2019h1v1h-1zM62%2019h1v1h-1zM64%2019h1v1h-1zM65%2019h1v1h-1zM78%2019h1v1h-1zM82%2019h1v1h-1zM13%2020h1v1h-1zM16%2020h1v1h-1zM30%2020h1v1h-1zM36%2020h1v1h-1zM43%2020h1v1h-1zM44%2020h1v1h-1zM54%2020h1v1h-1zM57%2020h1v1h-1zM62%2020h1v1h-1zM63%2020h1v1h-1zM80%2020h1v1h-1zM83%2020h1v1h-1zM88%2020h1v1h-1zM89%2020h1v1h-1zM91%2020h1v1h-1zM92%2020h1v1h-1zM6%2021h1v1h-1zM11%2021h1v1h-1zM14%2021h1v1h-1zM16%2021h1v1h-1zM17%2021h1v1h-1zM20%2021h1v1h-1zM25%2021h1v1h-1zM26%2021h1v1h-1zM28%2021h1v1h-1zM32%2021h1v1h-1zM42%2021h1v1h-1zM49%2021h1v1h-1zM50%2021h1v1h-1zM51%2021h1v1h-1zM52%2021h1v1h-1zM58%2021h1v1h-1zM60%2021h1v1h-1zM64%2021h1v1h-1zM67%2021h1v1h-1zM69%2021h1v1h-1zM81%2021h1v1h-1zM83%2021h1v1h-1zM9%2022h1v1h-1zM20%2022h1v1h-1zM24%2022h1v1h-1zM27%2022h1v1h-1zM33%2022h1v1h-1zM34%2022h1v1h-1zM38%2022h1v1h-1zM39%2022h1v1h-1zM55%2022h1v1h-1zM56%2022h1v1h-1zM61%2022h1v1h-1zM64%2022h1v1h-1zM66%2022h1v1h-1zM71%2022h1v1h-1zM78%2022h1v1h-1zM80%2022h1v1h-1zM81%2022h1v1h-1zM83%2022h1v1h-1zM86%2022h1v1h-1zM93%2022h1v1h-1zM0%2023h1v1h-1zM8%2023h1v1h-1zM13%2023h1v1h-1zM14%2023h1v1h-1zM15%2023h1v1h-1zM23%2023h1v1h-1zM41%2023h1v1h-1zM45%2023h1v1h-1zM52%2023h1v1h-1zM59%2023h1v1h-1zM66%2023h1v1h-1zM72%2023h1v1h-1zM73%2023h1v1h-1zM77%2023h1v1h-1zM79%2023h1v1h-1zM14%2024h1v1h-1zM21%2024h1v1h-1zM22%2024h1v1h-1zM35%2024h1v1h-1zM37%2024h1v1h-1zM39%2024h1v1h-1zM48%2024h1v1h-1zM54%2024h1v1h-1zM60%2024h1v1h-1zM63%2024h1v1h-1zM67%2024h1v1h-1zM74%2024h1v1h-1zM78%2024h1v1h-1zM79%2024h1v1h-1zM92%2024h1v1h-1zM14%2025h1v1h-1zM18%2025h1v1h-1zM32%2025h1v1h-1zM35%2025h1v1h-1zM38%2025h1v1h-1zM39%2025h1v1h-1zM42%2025h1v1h-1zM45%2025h1v1h-1zM52%2025h1v1h-1zM53%2025h1v1h-1zM57%2025h1v1h-1zM62%2025h1v1h-1zM86%2025h1v1h-1zM89%2025h1v1h-1zM91%2025h1v1h-1zM92%2025h1v1h-1zM1%2026h1v1h-1zM2%2026h1v1h-1zM3%2026h1v1h-1zM4%2026h1v1h-1zM5%2026h1v1h-1zM10%2026h1v1h-1zM12%2026h1v1h-1zM15%2026h1v1h-1zM22%2026h1v1h-1zM32%2026h1v1h-1zM41%2026h1v1h-1zM45%2026h1v1h-1zM60%2026h1v1h-1zM62%2026h1v1h-1zM67%2026h1v1h-1zM74%2026h1v1h-1zM76%2026h1v1h-1zM78%2026h1v1h-1zM82%2026h1v1h-1zM88%2026h1v1h-1zM93%2026h1v1h-1zM4%2027h1v1h-1zM7%2027h1v1h-1zM15%2027h1v1h-1zM18%2027h1v1h-1zM19%2027h1v1h-1zM39%2027h1v1h-1zM40%2027h1v1h-1zM58%2027h1v1h-1zM66%2027h1v1h-1zM72%2027h1v1h-1zM73%2027h1v1h-1zM75%2027h1v1h-1zM76%2027h1v1h-1zM79%2027h1v1h-1zM80%2027h1v1h-1zM91%2027h1v1h-1zM95%2027h1v1h-1zM1%2028h1v1h-1zM6%2028h1v1h-1zM8%2028h1v1h-1zM17%2028h1v1h-1zM21%2028h1v1h-1zM45%2028h1v1h-1zM55%2028h1v1h-1zM68%2028h1v1h-1zM69%2028h1v1h-1zM70%2028h1v1h-1zM75%2028h1v1h-1zM76%2028h1v1h-1zM95%2028h1v1h-1zM1%2029h1v1h-1zM6%2029h1v1h-1zM10%2029h1v1h-1zM26%2029h1v1h-1zM30%2029h1v1h-1zM31%2029h1v1h-1zM35%2029h1v1h-1zM44%2029h1v1h-1zM46%2029h1v1h-1zM47%2029h1v1h-1zM48%2029h1v1h-1zM53%2029h1v1h-1zM55%2029h1v1h-1zM74%2029h1v1h-1zM75%2029h1v1h-1zM83%2029h1v1h-1zM87%2029h1v1h-1zM89%2029h1v1h-1zM92%2029h1v1h-1zM94%2029h1v1h-1zM1%2030h1v1h-1zM4%2030h1v1h-1zM5%2030h1v1h-1zM9%2030h1v1h-1zM11%2030h1v1h-1zM16%2030h1v1h-1zM19%2030h1v1h-1zM22%2030h1v1h-1zM26%2030h1v1h-1zM31%2030h1v1h-1zM34%2030h1v1h-1zM48%2030h1v1h-1zM54%2030h1v1h-1zM70%2030h1v1h-1zM71%2030h1v1h-1zM76%2030h1v1h-1zM77%2030h1v1h-1zM84%2030h1v1h-1zM85%2030h1v1h-1zM91%2030h1v1h-1zM94%2030h1v1h-1zM95%2030h1v1h-1zM3%2031h1v1h-1zM8%2031h1v1h-1zM13%2031h1v1h-1zM15%2031h1v1h-1zM18%2031h1v1h-1zM27%2031h1v1h-1zM28%2031h1v1h-1zM44%2031h1v1h-1zM47%2031h1v1h-1zM50%2031h1v1h-1zM52%2031h1v1h-1zM58%2031h1v1h-1zM74%2031h1v1h-1zM82%2031h1v1h-1zM83%2031h1v1h-1zM85%2031h1v1h-1zM90%2031h1v1h-1zM91%2031h1v1h-1zM0%2032h1v1h-1zM8%2032h1v1h-1zM11%2032h1v1h-1zM14%2032h1v1h-1zM18%2032h1v1h-1zM20%2032h1v1h-1zM24%2032h1v1h-1zM25%2032h1v1h-1zM26%2032h1v1h-1zM28%2032h1v1h-1zM43%2032h1v1h-1zM45%2032h1v1h-1zM54%2032h1v1h-1zM57%2032h1v1h-1zM59%2032h1v1h-1zM60%2032h1v1h-1zM66%2032h1v1h-1zM68%2032h1v1h-1zM70%2032h1v1h-1zM74%2032h1v1h-1zM85%2032h1v1h-1zM91%2032h1v1h-1zM5%2033h1v1h-1zM7%2033h1v1h-1zM19%2033h1v1h-1zM21%2033h1v1h-1zM40%2033h1v1h-1zM44%2033h1v1h-1zM45%2033h1v1h-1zM47%2033h1v1h-1zM49%2033h1v1h-1zM53%2033h1v1h-1zM56%2033h1v1h-1zM61%2033h1v1h-1zM63%2033h1v1h-1zM64%2033h1v1h-1zM82%2033h1v1h-1zM83%2033h1v1h-1zM86%2033h1v1h-1zM89%2033h1v1h-1zM91%2033h1v1h-1zM93%2033h1v1h-1zM1%2034h1v1h-1zM3%2034h1v1h-1zM6%2034h1v1h-1zM7%2034h1v1h-1zM13%2034h1v1h-1zM23%2034h1v1h-1zM28%2034h1v1h-1zM38%2034h1v1h-1zM44%2034h1v1h-1zM56%2034h1v1h-1zM60%2034h1v1h-1zM71%2034h1v1h-1zM73%2034h1v1h-1zM74%2034h1v1h-1zM75%2034h1v1h-1zM85%2034h1v1h-1zM87%2034h1v1h-1zM90%2034h1v1h-1zM1%2035h1v1h-1zM2%2035h1v1h-1zM4%2035h1v1h-1zM5%2035h1v1h-1zM9%2035h1v1h-1zM12%2035h1v1h-1zM18%2035h1v1h-1zM19%2035h1v1h-1zM22%2035h1v1h-1zM29%2035h1v1h-1zM32%2035h1v1h-1zM36%2035h1v1h-1zM41%2035h1v1h-1zM45%2035h1v1h-1zM46%2035h1v1h-1zM51%2035h1v1h-1zM66%2035h1v1h-1zM71%2035h1v1h-1zM74%2035h1v1h-1zM79%2035h1v1h-1zM82%2035h1v1h-1zM91%2035h1v1h-1zM92%2035h1v1h-1zM94%2035h1v1h-1zM95%2035h1v1h-1zM0%2036h1v1h-1zM2%2036h1v1h-1zM4%2036h1v1h-1zM10%2036h1v1h-1zM16%2036h1v1h-1zM18%2036h1v1h-1zM20%2036h1v1h-1zM21%2036h1v1h-1zM24%2036h1v1h-1zM39%2036h1v1h-1zM49%2036h1v1h-1zM52%2036h1v1h-1zM57%2036h1v1h-1zM64%2036h1v1h-1zM66%2036h1v1h-1zM68%2036h1v1h-1zM87%2036h1v1h-1zM3%2037h1v1h-1zM6%2037h1v1h-1zM20%2037h1v1h-1zM25%2037h1v1h-1zM30%2037h1v1h-1zM33%2037h1v1h-1zM34%2037h1v1h-1zM37%2037h1v1h-1zM38%2037h1v1h-1zM43%2037h1v1h-1zM45%2037h1v1h-1zM47%2037h1v1h-1zM56%2037h1v1h-1zM72%2037h1v1h-1zM74%2037h1v1h-1zM78%2037h1v1h-1zM80%2037h1v1h-1zM84%2037h1v1h-1zM86%2037h1v1h-1zM88%2037h1v1h-1zM9%2038h1v1h-1zM13%2038h1v1h-1zM20%2038h1v1h-1zM29%2038h1v1h-1zM48%2038h1v1h-1zM49%2038h1v1h-1zM50%2038h1v1h-1zM52%2038h1v1h-1zM54%2038h1v1h-1zM73%2038h1v1h-1zM74%2038h1v1h-1zM76%2038h1v1h-1zM77%2038h1v1h-1zM90%2038h1v1h-1zM93%2038h1v1h-1zM6%2039h1v1h-1zM11%2039h1v1h-1zM20%2039h1v1h-1zM21%2039h1v1h-1zM28%2039h1v1h-1zM33%2039h1v1h-1zM54%2039h1v1h-1zM57%2039h1v1h-1zM64%2039h1v1h-1zM69%2039h1v1h-1zM70%2039h1v1h-1zM71%2039h1v1h-1zM74%2039h1v1h-1zM90%2039h1v1h-1zM91%2039h1v1h-1zM1%2040h1v1h-1zM8%2040h1v1h-1zM13%2040h1v1h-1zM34%2040h1v1h-1zM39%2040h1v1h-1zM52%2040h1v1h-1zM56%2040h1v1h-1zM60%2040h1v1h-1zM67%2040h1v1h-1zM71%2040h1v1h-1zM72%2040h1v1h-1zM89%2040h1v1h-1zM4%2041h1v1h-1zM30%2041h1v1h-1zM47%2041h1v1h-1zM48%2041h1v1h-1zM64%2041h1v1h-1zM66%2041h1v1h-1zM67%2041h1v1h-1zM70%2041h1v1h-1zM80%2041h1v1h-1zM92%2041h1v1h-1zM3%2042h1v1h-1zM9%2042h1v1h-1zM10%2042h1v1h-1zM22%2042h1v1h-1zM28%2042h1v1h-1zM29%2042h1v1h-1zM31%2042h1v1h-1zM36%2042h1v1h-1zM40%2042h1v1h-1zM43%2042h1v1h-1zM45%2042h1v1h-1zM48%2042h1v1h-1zM62%2042h1v1h-1zM67%2042h1v1h-1zM68%2042h1v1h-1zM87%2042h1v1h-1zM90%2042h1v1h-1zM92%2042h1v1h-1zM2%2043h1v1h-1zM4%2043h1v1h-1zM15%2043h1v1h-1zM23%2043h1v1h-1zM29%2043h1v1h-1zM30%2043h1v1h-1zM36%2043h1v1h-1zM45%2043h1v1h-1zM58%2043h1v1h-1zM62%2043h1v1h-1zM63%2043h1v1h-1zM69%2043h1v1h-1zM85%2043h1v1h-1zM91%2043h1v1h-1zM20%2044h1v1h-1zM21%2044h1v1h-1zM24%2044h1v1h-1zM26%2044h1v1h-1zM46%2044h1v1h-1zM47%2044h1v1h-1zM52%2044h1v1h-1zM56%2044h1v1h-1zM59%2044h1v1h-1zM64%2044h1v1h-1zM69%2044h1v1h-1zM74%2044h1v1h-1zM75%2044h1v1h-1zM95%2044h1v1h-1zM0%2045h1v1h-1zM1%2045h1v1h-1zM2%2045h1v1h-1zM7%2045h1v1h-1zM17%2045h1v1h-1zM21%2045h1v1h-1zM23%2045h1v1h-1zM24%2045h1v1h-1zM27%2045h1v1h-1zM31%2045h1v1h-1zM32%2045h1v1h-1zM33%2045h1v1h-1zM37%2045h1v1h-1zM49%2045h1v1h-1zM63%2045h1v1h-1zM67%2045h1v1h-1zM80%2045h1v1h-1zM87%2045h1v1h-1zM91%2045h1v1h-1zM3%2046h1v1h-1zM8%2046h1v1h-1zM13%2046h1v1h-1zM16%2046h1v1h-1zM31%2046h1v1h-1zM34%2046h1v1h-1zM39%2046h1v1h-1zM42%2046h1v1h-1zM43%2046h1v1h-1zM56%2046h1v1h-1zM59%2046h1v1h-1zM60%2046h1v1h-1zM62%2046h1v1h-1zM64%2046h1v1h-1zM69%2046h1v1h-1zM71%2046h1v1h-1zM72%2046h1v1h-1zM75%2046h1v1h-1zM86%2046h1v1h-1zM88%2046h1v1h-1zM89%2046h1v1h-1zM94%2046h1v1h-1zM95%2046h1v1h-1zM9%2047h1v1h-1zM14%2047h1v1h-1zM15%2047h1v1h-1zM18%2047h1v1h-1zM19%2047h1v1h-1zM24%2047h1v1h-1zM26%2047h1v1h-1zM29%2047h1v1h-1zM33%2047h1v1h-1zM41%2047h1v1h-1zM45%2047h1v1h-1zM48%2047h1v1h-1zM50%2047h1v1h-1zM56%2047h1v1h-1zM65%2047h1v1h-1zM72%2047h1v1h-1zM80%2047h1v1h-1zM88%2047h1v1h-1zM91%2047h1v1h-1zM6%2048h1v1h-1zM8%2048h1v1h-1zM11%2048h1v1h-1zM12%2048h1v1h-1zM18%2048h1v1h-1zM19%2048h1v1h-1zM20%2048h1v1h-1zM23%2048h1v1h-1zM24%2048h1v1h-1zM32%2048h1v1h-1zM44%2048h1v1h-1zM48%2048h1v1h-1zM82%2048h1v1h-1zM42%2049h1v1h-1zM53%2049h1v1h-1zM54%2049h1v1h-1zM58%2049h1v1h-1zM67%2049h1v1h-1zM71%2049h1v1h-1zM78%2049h1v1h-1zM83%2049h1v1h-1zM87%2049h1v1h-1zM89%2049h1v1h-1zM95%2049h1v1h-1zM2%2050h1v1h-1zM3%2050h1v1h-1zM22%2050h1v1h-1zM27%2050h1v1h-1zM29%2050h1v1h-1zM30%2050h1v1h-1zM37%2050h1v1h-1zM43%2050h1v1h-1zM44%2050h1v1h-1zM47%2050h1v1h-1zM49%2050h1v1h-1zM51%2050h1v1h-1zM78%2050h1v1h-1zM91%2050h1v1h-1zM94%2050h1v1h-1zM2%2051h1v1h-1zM8%2051h1v1h-1zM15%2051h1v1h-1zM17%2051h1v1h-1zM21%2051h1v1h-1zM33%2051h1v1h-1zM40%2051h1v1h-1zM44%2051h1v1h-1zM54%2051h1v1h-1zM57%2051h1v1h-1zM61%2051h1v1h-1zM64%2051h1v1h-1zM74%2051h1v1h-1zM81%2051h1v1h-1zM87%2051h1v1h-1zM94%2051h1v1h-1zM3%2052h1v1h-1zM9%2052h1v1h-1zM18%2052h1v1h-1zM32%2052h1v1h-1zM46%2052h1v1h-1zM70%2052h1v1h-1zM76%2052h1v1h-1zM81%2052h1v1h-1zM93%2052h1v1h-1zM0%2053h1v1h-1zM20%2053h1v1h-1zM29%2053h1v1h-1zM37%2053h1v1h-1zM39%2053h1v1h-1zM43%2053h1v1h-1zM48%2053h1v1h-1zM51%2053h1v1h-1zM53%2053h1v1h-1zM58%2053h1v1h-1zM63%2053h1v1h-1zM66%2053h1v1h-1zM68%2053h1v1h-1zM69%2053h1v1h-1zM79%2053h1v1h-1zM83%2053h1v1h-1zM86%2053h1v1h-1zM89%2053h1v1h-1zM92%2053h1v1h-1zM93%2053h1v1h-1zM4%2054h1v1h-1zM11%2054h1v1h-1zM19%2054h1v1h-1zM21%2054h1v1h-1zM25%2054h1v1h-1zM28%2054h1v1h-1zM43%2054h1v1h-1zM52%2054h1v1h-1zM54%2054h1v1h-1zM62%2054h1v1h-1zM68%2054h1v1h-1zM74%2054h1v1h-1zM84%2054h1v1h-1zM93%2054h1v1h-1zM94%2054h1v1h-1zM95%2054h1v1h-1zM2%2055h1v1h-1zM5%2055h1v1h-1zM11%2055h1v1h-1zM17%2055h1v1h-1zM19%2055h1v1h-1zM27%2055h1v1h-1zM30%2055h1v1h-1zM36%2055h1v1h-1zM44%2055h1v1h-1zM46%2055h1v1h-1zM51%2055h1v1h-1zM53%2055h1v1h-1zM55%2055h1v1h-1zM58%2055h1v1h-1zM67%2055h1v1h-1zM73%2055h1v1h-1zM77%2055h1v1h-1zM79%2055h1v1h-1zM80%2055h1v1h-1zM84%2055h1v1h-1zM87%2055h1v1h-1zM92%2055h1v1h-1zM0%2056h1v1h-1zM3%2056h1v1h-1zM6%2056h1v1h-1zM7%2056h1v1h-1zM14%2056h1v1h-1zM24%2056h1v1h-1zM34%2056h1v1h-1zM36%2056h1v1h-1zM43%2056h1v1h-1zM60%2056h1v1h-1zM66%2056h1v1h-1zM67%2056h1v1h-1zM68%2056h1v1h-1zM70%2056h1v1h-1zM74%2056h1v1h-1zM77%2056h1v1h-1zM79%2056h1v1h-1zM87%2056h1v1h-1zM10%2057h1v1h-1zM11%2057h1v1h-1zM14%2057h1v1h-1zM20%2057h1v1h-1zM25%2057h1v1h-1zM30%2057h1v1h-1zM32%2057h1v1h-1zM40%2057h1v1h-1zM55%2057h1v1h-1zM59%2057h1v1h-1zM60%2057h1v1h-1zM63%2057h1v1h-1zM71%2057h1v1h-1zM76%2057h1v1h-1zM88%2057h1v1h-1zM91%2057h1v1h-1zM95%2057h1v1h-1zM0%2058h1v1h-1zM12%2058h1v1h-1zM17%2058h1v1h-1zM20%2058h1v1h-1zM27%2058h1v1h-1zM28%2058h1v1h-1zM29%2058h1v1h-1zM31%2058h1v1h-1zM36%2058h1v1h-1zM44%2058h1v1h-1zM52%2058h1v1h-1zM65%2058h1v1h-1zM66%2058h1v1h-1zM72%2058h1v1h-1zM73%2058h1v1h-1zM81%2058h1v1h-1zM84%2058h1v1h-1zM86%2058h1v1h-1zM91%2058h1v1h-1zM95%2058h1v1h-1zM1%2059h1v1h-1zM3%2059h1v1h-1zM4%2059h1v1h-1zM11%2059h1v1h-1zM22%2059h1v1h-1zM24%2059h1v1h-1zM28%2059h1v1h-1zM37%2059h1v1h-1zM40%2059h1v1h-1zM42%2059h1v1h-1zM44%2059h1v1h-1zM51%2059h1v1h-1zM56%2059h1v1h-1zM61%2059h1v1h-1zM62%2059h1v1h-1zM70%2059h1v1h-1zM72%2059h1v1h-1zM93%2059h1v1h-1zM6%2060h1v1h-1zM12%2060h1v1h-1zM13%2060h1v1h-1zM14%2060h1v1h-1zM15%2060h1v1h-1zM25%2060h1v1h-1zM30%2060h1v1h-1zM33%2060h1v1h-1zM34%2060h1v1h-1zM45%2060h1v1h-1zM49%2060h1v1h-1zM53%2060h1v1h-1zM56%2060h1v1h-1zM58%2060h1v1h-1zM62%2060h1v1h-1zM63%2060h1v1h-1zM66%2060h1v1h-1zM73%2060h1v1h-1zM74%2060h1v1h-1zM78%2060h1v1h-1zM86%2060h1v1h-1zM91%2060h1v1h-1zM95%2060h1v1h-1zM1%2061h1v1h-1zM2%2061h1v1h-1zM3%2061h1v1h-1zM10%2061h1v1h-1zM41%2061h1v1h-1zM43%2061h1v1h-1zM44%2061h1v1h-1zM58%2061h1v1h-1zM64%2061h1v1h-1zM68%2061h1v1h-1zM73%2061h1v1h-1zM75%2061h1v1h-1zM78%2061h1v1h-1zM88%2061h1v1h-1zM3%2062h1v1h-1zM6%2062h1v1h-1zM12%2062h1v1h-1zM15%2062h1v1h-1zM18%2062h1v1h-1zM19%2062h1v1h-1zM33%2062h1v1h-1zM36%2062h1v1h-1zM39%2062h1v1h-1zM42%2062h1v1h-1zM44%2062h1v1h-1zM45%2062h1v1h-1zM47%2062h1v1h-1zM54%2062h1v1h-1zM58%2062h1v1h-1zM62%2062h1v1h-1zM63%2062h1v1h-1zM65%2062h1v1h-1zM66%2062h1v1h-1zM67%2062h1v1h-1zM68%2062h1v1h-1zM69%2062h1v1h-1zM77%2062h1v1h-1zM81%2062h1v1h-1zM82%2062h1v1h-1zM86%2062h1v1h-1zM87%2062h1v1h-1zM89%2062h1v1h-1zM92%2062h1v1h-1zM2%2063h1v1h-1zM5%2063h1v1h-1zM10%2063h1v1h-1zM11%2063h1v1h-1zM14%2063h1v1h-1zM15%2063h1v1h-1zM17%2063h1v1h-1zM18%2063h1v1h-1zM22%2063h1v1h-1zM26%2063h1v1h-1zM31%2063h1v1h-1zM47%2063h1v1h-1zM50%2063h1v1h-1zM56%2063h1v1h-1zM57%2063h1v1h-1zM67%2063h1v1h-1zM70%2063h1v1h-1zM71%2063h1v1h-1zM73%2063h1v1h-1zM74%2063h1v1h-1zM78%2063h1v1h-1zM81%2063h1v1h-1zM84%2063h1v1h-1zM89%2063h1v1h-1zM91%2063h1v1h-1zM94%2063h1v1h-1zM0%2064h1v1h-1zM1%2064h1v1h-1zM2%2064h1v1h-1zM3%2064h1v1h-1zM21%2064h1v1h-1zM25%2064h1v1h-1zM26%2064h1v1h-1zM31%2064h1v1h-1zM39%2064h1v1h-1zM41%2064h1v1h-1zM52%2064h1v1h-1zM57%2064h1v1h-1zM59%2064h1v1h-1zM61%2064h1v1h-1zM62%2064h1v1h-1zM64%2064h1v1h-1zM75%2064h1v1h-1zM79%2064h1v1h-1zM90%2064h1v1h-1zM91%2064h1v1h-1zM94%2064h1v1h-1zM95%2064h1v1h-1zM3%2065h1v1h-1zM15%2065h1v1h-1zM36%2065h1v1h-1zM37%2065h1v1h-1zM39%2065h1v1h-1zM42%2065h1v1h-1zM49%2065h1v1h-1zM53%2065h1v1h-1zM67%2065h1v1h-1zM74%2065h1v1h-1zM82%2065h1v1h-1zM83%2065h1v1h-1zM85%2065h1v1h-1zM89%2065h1v1h-1zM94%2065h1v1h-1zM1%2066h1v1h-1zM3%2066h1v1h-1zM9%2066h1v1h-1zM14%2066h1v1h-1zM15%2066h1v1h-1zM33%2066h1v1h-1zM38%2066h1v1h-1zM50%2066h1v1h-1zM53%2066h1v1h-1zM70%2066h1v1h-1zM80%2066h1v1h-1zM8%2067h1v1h-1zM10%2067h1v1h-1zM11%2067h1v1h-1zM14%2067h1v1h-1zM15%2067h1v1h-1zM29%2067h1v1h-1zM38%2067h1v1h-1zM45%2067h1v1h-1zM46%2067h1v1h-1zM49%2067h1v1h-1zM61%2067h1v1h-1zM62%2067h1v1h-1zM63%2067h1v1h-1zM67%2067h1v1h-1zM74%2067h1v1h-1zM75%2067h1v1h-1zM86%2067h1v1h-1zM88%2067h1v1h-1zM94%2067h1v1h-1zM4%2068h1v1h-1zM8%2068h1v1h-1zM12%2068h1v1h-1zM14%2068h1v1h-1zM16%2068h1v1h-1zM19%2068h1v1h-1zM24%2068h1v1h-1zM45%2068h1v1h-1zM46%2068h1v1h-1zM49%2068h1v1h-1zM56%2068h1v1h-1zM62%2068h1v1h-1zM64%2068h1v1h-1zM65%2068h1v1h-1zM67%2068h1v1h-1zM71%2068h1v1h-1zM77%2068h1v1h-1zM90%2068h1v1h-1zM95%2068h1v1h-1zM4%2069h1v1h-1zM7%2069h1v1h-1zM9%2069h1v1h-1zM14%2069h1v1h-1zM17%2069h1v1h-1zM22%2069h1v1h-1zM23%2069h1v1h-1zM27%2069h1v1h-1zM28%2069h1v1h-1zM41%2069h1v1h-1zM46%2069h1v1h-1zM71%2069h1v1h-1zM86%2069h1v1h-1zM89%2069h1v1h-1zM94%2069h1v1h-1zM95%2069h1v1h-1zM16%2070h1v1h-1zM39%2070h1v1h-1zM60%2070h1v1h-1zM61%2070h1v1h-1zM63%2070h1v1h-1zM64%2070h1v1h-1zM79%2070h1v1h-1zM80%2070h1v1h-1zM95%2070h1v1h-1zM0%2071h1v1h-1zM2%2071h1v1h-1zM12%2071h1v1h-1zM14%2071h1v1h-1zM15%2071h1v1h-1zM30%2071h1v1h-1zM39%2071h1v1h-1zM40%2071h1v1h-1zM43%2071h1v1h-1zM48%2071h1v1h-1zM52%2071h1v1h-1zM54%2071h1v1h-1zM56%2071h1v1h-1zM73%2071h1v1h-1zM89%2071h1v1h-1zM6%2072h1v1h-1zM8%2072h1v1h-1zM9%2072h1v1h-1zM13%2072h1v1h-1zM17%2072h1v1h-1zM20%2072h1v1h-1zM25%2072h1v1h-1zM30%2072h1v1h-1zM36%2072h1v1h-1zM37%2072h1v1h-1zM42%2072h1v1h-1zM62%2072h1v1h-1zM63%2072h1v1h-1zM65%2072h1v1h-1zM66%2072h1v1h-1zM68%2072h1v1h-1zM75%2072h1v1h-1zM84%2072h1v1h-1zM88%2072h1v1h-1zM8%2073h1v1h-1zM10%2073h1v1h-1zM17%2073h1v1h-1zM19%2073h1v1h-1zM25%2073h1v1h-1zM29%2073h1v1h-1zM31%2073h1v1h-1zM35%2073h1v1h-1zM38%2073h1v1h-1zM42%2073h1v1h-1zM48%2073h1v1h-1zM50%2073h1v1h-1zM57%2073h1v1h-1zM68%2073h1v1h-1zM76%2073h1v1h-1zM80%2073h1v1h-1zM89%2073h1v1h-1zM8%2074h1v1h-1zM9%2074h1v1h-1zM30%2074h1v1h-1zM42%2074h1v1h-1zM50%2074h1v1h-1zM57%2074h1v1h-1zM60%2074h1v1h-1zM66%2074h1v1h-1zM72%2074h1v1h-1zM73%2074h1v1h-1zM75%2074h1v1h-1zM77%2074h1v1h-1zM81%2074h1v1h-1zM87%2074h1v1h-1zM90%2074h1v1h-1zM3%2075h1v1h-1zM10%2075h1v1h-1zM18%2075h1v1h-1zM32%2075h1v1h-1zM43%2075h1v1h-1zM48%2075h1v1h-1zM49%2075h1v1h-1zM51%2075h1v1h-1zM54%2075h1v1h-1zM58%2075h1v1h-1zM59%2075h1v1h-1zM66%2075h1v1h-1zM67%2075h1v1h-1zM69%2075h1v1h-1zM72%2075h1v1h-1zM73%2075h1v1h-1zM81%2075h1v1h-1zM1%2076h1v1h-1zM6%2076h1v1h-1zM7%2076h1v1h-1zM12%2076h1v1h-1zM18%2076h1v1h-1zM19%2076h1v1h-1zM21%2076h1v1h-1zM22%2076h1v1h-1zM33%2076h1v1h-1zM34%2076h1v1h-1zM40%2076h1v1h-1zM46%2076h1v1h-1zM48%2076h1v1h-1zM62%2076h1v1h-1zM75%2076h1v1h-1zM79%2076h1v1h-1zM81%2076h1v1h-1zM82%2076h1v1h-1zM85%2076h1v1h-1zM88%2076h1v1h-1zM93%2076h1v1h-1zM0%2077h1v1h-1zM5%2077h1v1h-1zM6%2077h1v1h-1zM8%2077h1v1h-1zM11%2077h1v1h-1zM12%2077h1v1h-1zM13%2077h1v1h-1zM17%2077h1v1h-1zM22%2077h1v1h-1zM25%2077h1v1h-1zM33%2077h1v1h-1zM36%2077h1v1h-1zM37%2077h1v1h-1zM41%2077h1v1h-1zM61%2077h1v1h-1zM72%2077h1v1h-1zM74%2077h1v1h-1zM75%2077h1v1h-1zM83%2077h1v1h-1zM87%2077h1v1h-1zM89%2077h1v1h-1zM3%2078h1v1h-1zM7%2078h1v1h-1zM13%2078h1v1h-1zM14%2078h1v1h-1zM18%2078h1v1h-1zM33%2078h1v1h-1zM42%2078h1v1h-1zM58%2078h1v1h-1zM65%2078h1v1h-1zM68%2078h1v1h-1zM73%2078h1v1h-1zM78%2078h1v1h-1zM91%2078h1v1h-1zM0%2079h1v1h-1zM2%2079h1v1h-1zM18%2079h1v1h-1zM22%2079h1v1h-1zM25%2079h1v1h-1zM32%2079h1v1h-1zM35%2079h1v1h-1zM65%2079h1v1h-1zM73%2079h1v1h-1zM85%2079h1v1h-1zM94%2079h1v1h-1zM1%2080h1v1h-1zM2%2080h1v1h-1zM5%2080h1v1h-1zM9%2080h1v1h-1zM10%2080h1v1h-1zM12%2080h1v1h-1zM15%2080h1v1h-1zM27%2080h1v1h-1zM29%2080h1v1h-1zM30%2080h1v1h-1zM33%2080h1v1h-1zM34%2080h1v1h-1zM42%2080h1v1h-1zM47%2080h1v1h-1zM54%2080h1v1h-1zM56%2080h1v1h-1zM62%2080h1v1h-1zM82%2080h1v1h-1zM87%2080h1v1h-1zM89%2080h1v1h-1zM94%2080h1v1h-1zM10%2081h1v1h-1zM12%2081h1v1h-1zM14%2081h1v1h-1zM19%2081h1v1h-1zM20%2081h1v1h-1zM24%2081h1v1h-1zM33%2081h1v1h-1zM34%2081h1v1h-1zM41%2081h1v1h-1zM43%2081h1v1h-1zM51%2081h1v1h-1zM58%2081h1v1h-1zM71%2081h1v1h-1zM78%2081h1v1h-1zM80%2081h1v1h-1zM92%2081h1v1h-1zM25%2082h1v1h-1zM34%2082h1v1h-1zM36%2082h1v1h-1zM46%2082h1v1h-1zM47%2082h1v1h-1zM48%2082h1v1h-1zM51%2082h1v1h-1zM67%2082h1v1h-1zM70%2082h1v1h-1zM74%2082h1v1h-1zM75%2082h1v1h-1zM87%2082h1v1h-1zM91%2082h1v1h-1zM95%2082h1v1h-1zM6%2083h1v1h-1zM15%2083h1v1h-1zM20%2083h1v1h-1zM25%2083h1v1h-1zM27%2083h1v1h-1zM31%2083h1v1h-1zM45%2083h1v1h-1zM51%2083h1v1h-1zM52%2083h1v1h-1zM55%2083h1v1h-1zM56%2083h1v1h-1zM61%2083h1v1h-1zM64%2083h1v1h-1zM67%2083h1v1h-1zM77%2083h1v1h-1zM79%2083h1v1h-1zM83%2083h1v1h-1zM87%2083h1v1h-1zM88%2083h1v1h-1zM0%2084h1v1h-1zM3%2084h1v1h-1zM5%2084h1v1h-1zM6%2084h1v1h-1zM20%2084h1v1h-1zM21%2084h1v1h-1zM22%2084h1v1h-1zM27%2084h1v1h-1zM28%2084h1v1h-1zM45%2084h1v1h-1zM46%2084h1v1h-1zM53%2084h1v1h-1zM62%2084h1v1h-1zM66%2084h1v1h-1zM78%2084h1v1h-1zM79%2084h1v1h-1zM85%2084h1v1h-1zM87%2084h1v1h-1zM90%2084h1v1h-1zM6%2085h1v1h-1zM13%2085h1v1h-1zM15%2085h1v1h-1zM17%2085h1v1h-1zM29%2085h1v1h-1zM31%2085h1v1h-1zM37%2085h1v1h-1zM49%2085h1v1h-1zM54%2085h1v1h-1zM58%2085h1v1h-1zM83%2085h1v1h-1zM94%2085h1v1h-1zM2%2086h1v1h-1zM5%2086h1v1h-1zM10%2086h1v1h-1zM11%2086h1v1h-1zM16%2086h1v1h-1zM21%2086h1v1h-1zM26%2086h1v1h-1zM31%2086h1v1h-1zM33%2086h1v1h-1zM37%2086h1v1h-1zM41%2086h1v1h-1zM46%2086h1v1h-1zM51%2086h1v1h-1zM52%2086h1v1h-1zM55%2086h1v1h-1zM57%2086h1v1h-1zM59%2086h1v1h-1zM60%2086h1v1h-1zM63%2086h1v1h-1zM69%2086h1v1h-1zM88%2086h1v1h-1zM89%2086h1v1h-1zM93%2086h1v1h-1zM5%2087h1v1h-1zM7%2087h1v1h-1zM8%2087h1v1h-1zM11%2087h1v1h-1zM21%2087h1v1h-1zM31%2087h1v1h-1zM37%2087h1v1h-1zM48%2087h1v1h-1zM50%2087h1v1h-1zM70%2087h1v1h-1zM72%2087h1v1h-1zM75%2087h1v1h-1zM80%2087h1v1h-1zM92%2087h1v1h-1zM36%2088h1v1h-1zM46%2088h1v1h-1zM49%2088h1v1h-1zM55%2088h1v1h-1zM66%2088h1v1h-1zM67%2088h1v1h-1zM69%2088h1v1h-1zM74%2088h1v1h-1zM81%2088h1v1h-1zM83%2088h1v1h-1zM84%2088h1v1h-1zM85%2088h1v1h-1zM87%2088h1v1h-1zM89%2088h1v1h-1zM1%2089h1v1h-1zM10%2089h1v1h-1zM12%2089h1v1h-1zM14%2089h1v1h-1zM15%2089h1v1h-1zM27%2089h1v1h-1zM34%2089h1v1h-1zM44%2089h1v1h-1zM45%2089h1v1h-1zM59%2089h1v1h-1zM60%2089h1v1h-1zM61%2089h1v1h-1zM64%2089h1v1h-1zM65%2089h1v1h-1zM74%2089h1v1h-1zM75%2089h1v1h-1zM76%2089h1v1h-1zM83%2089h1v1h-1zM86%2089h1v1h-1zM91%2089h1v1h-1zM2%2090h1v1h-1zM5%2090h1v1h-1zM9%2090h1v1h-1zM11%2090h1v1h-1zM29%2090h1v1h-1zM30%2090h1v1h-1zM34%2090h1v1h-1zM36%2090h1v1h-1zM41%2090h1v1h-1zM45%2090h1v1h-1zM48%2090h1v1h-1zM58%2090h1v1h-1zM61%2090h1v1h-1zM70%2090h1v1h-1zM86%2090h1v1h-1zM90%2090h1v1h-1zM93%2090h1v1h-1zM0%2091h1v1h-1zM8%2091h1v1h-1zM13%2091h1v1h-1zM48%2091h1v1h-1zM58%2091h1v1h-1zM64%2091h1v1h-1zM65%2091h1v1h-1zM68%2091h1v1h-1zM84%2091h1v1h-1zM88%2091h1v1h-1zM89%2091h1v1h-1zM91%2091h1v1h-1zM11%2092h1v1h-1zM12%2092h1v1h-1zM18%2092h1v1h-1zM26%2092h1v1h-1zM35%2092h1v1h-1zM41%2092h1v1h-1zM47%2092h1v1h-1zM50%2092h1v1h-1zM68%2092h1v1h-1zM87%2092h1v1h-1zM4%2093h1v1h-1zM10%2093h1v1h-1zM11%2093h1v1h-1zM14%2093h1v1h-1zM18%2093h1v1h-1zM22%2093h1v1h-1zM40%2093h1v1h-1zM44%2093h1v1h-1zM48%2093h1v1h-1zM51%2093h1v1h-1zM55%2093h1v1h-1zM63%2093h1v1h-1zM64%2093h1v1h-1zM72%2093h1v1h-1zM77%2093h1v1h-1zM79%2093h1v1h-1zM82%2093h1v1h-1zM85%2093h1v1h-1zM87%2093h1v1h-1zM88%2093h1v1h-1zM92%2093h1v1h-1zM4%2094h1v1h-1zM19%2094h1v1h-1zM22%2094h1v1h-1zM26%2094h1v1h-1zM39%2094h1v1h-1zM43%2094h1v1h-1zM46%2094h1v1h-1zM48%2094h1v1h-1zM63%2094h1v1h-1zM65%2094h1v1h-1zM70%2094h1v1h-1zM74%2094h1v1h-1zM83%2094h1v1h-1zM88%2094h1v1h-1zM92%2094h1v1h-1zM8%2095h1v1h-1zM18%2095h1v1h-1zM22%2095h1v1h-1zM37%2095h1v1h-1zM42%2095h1v1h-1zM43%2095h1v1h-1zM52%2095h1v1h-1zM54%2095h1v1h-1zM57%2095h1v1h-1zM67%2095h1v1h-1zM68%2095h1v1h-1zM71%2095h1v1h-1zM77%2095h1v1h-1zM84%2095h1v1h-1z%22%2F%3E%3C%2Fsvg%3E");
+  background-repeat: repeat;
+  background-blend-mode: soft-light;
+}
+/* Small responses to navigation, theme changes, and the hero. */
+.brand-mark::before {
+  content:"";
+  position:absolute;
+  inset:-9px;
+  border-radius:50%;
+  background:radial-gradient(circle,#ffc77280,transparent 69%);
+  opacity:0;
+  pointer-events:none;
+}
+.brand:is(:hover,:focus-visible) .brand-mark::before { opacity:1; }
+
+.hero-petal {
+  position:absolute;
+  z-index:2;
+  top:8%;
+  right:14%;
+  width:9px;
+  height:13px;
+  background:linear-gradient(145deg,#ffd09a,#cf713b);
+  border-radius:78% 20% 68% 30%;
+  pointer-events:none;
+  opacity:0;
+}
+.site-footer:has(.footer-bottom a:is(:hover,:focus-visible))::before { opacity:.22; }
+
+@media (prefers-reduced-motion:no-preference) {
+  .brand-mark::before { transition:opacity .24s ease; }
+  body, .site-frame { transition:background-color .35s ease, border-color .35s ease; }
+  .theme-toggle { transition:background-color .3s ease, color .3s ease, border-color .3s ease; }
+  .theme-toggle span { transition:box-shadow .3s ease, transform .3s ease, width .3s ease, height .3s ease; }
+  .hero-petal.is-drifting { animation:petal-drift 1.45s ease-in-out both; }
+  @keyframes petal-drift {
+    0% { opacity:0; transform:translate(0,0) rotate(-26deg); }
+    22% { opacity:.9; }
+    65% { opacity:.8; transform:translate(-24px,34px) rotate(47deg); }
+    100% { opacity:0; transform:translate(-38px,65px) rotate(104deg); }
+  }
+  .site-footer::before { transform-origin:86% 92%; }
+  .site-footer:has(.footer-bottom a:is(:hover,:focus-visible))::before {
+    animation:palm-sway .85s ease-in-out;
+  }
+  @keyframes palm-sway {
+    0%, 100% { transform:rotate(0); }
+    37% { transform:rotate(-4deg); }
+    69% { transform:rotate(1.5deg); }
+  }
+}
+.menu-toggle { display:none; }
+@media screen and (max-width:1000px) {
+  header { min-height:56px; gap:0 6px; padding:5px 0; }
+  header .brand { margin-right:auto; font-size:.93rem; gap:6px; }
+  .brand-icon { width:30px; height:30px; }
+  .menu-toggle:not([hidden]) {
+    display:block;
+    order:1;
+    min-height:44px;
+    padding:0 12px;
+    background:var(--panel);
+    color:var(--ink);
+    border:1px solid var(--line);
+    border-radius:24px;
+    font:inherit;
+    font-size:.88rem;
+    cursor:pointer;
+  }
+  #main-nav { order:2; width:100%; display:grid; grid-template-columns:1fr 1fr; gap:0 10px; }
+  .menu-toggle:not([hidden])[aria-expanded="false"] + #main-nav { display:none; }
+}
+@media screen and (max-width:900px) {
+  .hero { grid-template-columns:minmax(0,1fr); gap:0; padding-inline-end:0; }
+  .wrap { width:calc(100% - 20px); }
+  .hero { border-radius:15px; }
+  .hero > div:first-child { padding:16px 14px 12px; min-width:0; }
+  .hero h1 { margin-bottom:6px; font-size:clamp(2.4rem,11vw,3.25rem); }
+  .hero .role { font-size:.92rem; line-height:1.3; }
+  .hero .lead { font-size:.92rem; line-height:1.43; }
+  .hero .links { margin-top:10px; gap:6px; }
+  .hero .links a { font-size:.86rem; padding:6px 9px; justify-content:center; flex:auto; }
+  .hero .links a[href="#work"] { display:none; }
+  .hero .profile-card { margin:0 12px 12px; padding:11px; }
+  .profile-overview { gap:12px; }
+  .profile-photo { height:72px; width:72px; }
+  .profile-overview .profile-facts { gap:4px; line-height:1.25; }
+  .profile-facts dt { font-size:.76rem; }
+  .profile-overview .profile-facts dd { font-size:.9rem; }
+  .profile-card > .skills { margin:9px 0 0; padding-top:8px; gap:4px; }
+  .hero .skills li { font-size:.75rem; padding:2px 7px; }
+}
+.header-tools { display:flex; gap:4px; }
+.search-trigger, .search-close {
+  width:44px; height:44px; border:1px solid var(--line); border-radius:50%;
+  background:var(--panel); color:var(--ink); cursor:pointer; font-size:1.4rem;
+}
+.search-trigger { position:relative; }
+.search-trigger::before, .search-trigger::after { content:""; position:absolute; }
+.search-trigger::before { left:12px; top:11px; width:12px; height:12px; border:2px solid; border-radius:50%; }
+.search-trigger::after { width:9px; height:2px; left:24px; top:27px; background:currentColor; transform:rotate(45deg); }
+#search-dialog {
+  margin:auto; width:min(32rem,92vw); max-height:75dvh; padding:14px;
+  background:var(--paper); color:var(--ink); border:1px solid var(--line); border-radius:18px;
+}
+#search-dialog::backdrop { background:#081e19a6; }
+.search-bar { display:flex; gap:8px; }
+.search-bar input { flex:1; min-width:0; font:inherit; font-size:16px; padding:0 12px; border-radius:12px; border:1px solid var(--line); color:inherit; background:var(--panel); }
+#search-results button { display:block; width:100%; text-align:left; padding:12px; min-height:44px; font:inherit; color:inherit; cursor:pointer; background:transparent; border:0; border-bottom:1px solid var(--line); }
+#search-results button:is(:hover,:focus-visible) { background:var(--brand-soft); }
+#search-results p { padding:12px; }
+@media(max-width:360px) {
+  header { gap:3px; }
+  header .brand { font-size:.82rem; gap:3px; }
+  .menu-toggle:not([hidden]) { padding:0 7px; }
+}
+@media print { .header-tools, #search-dialog { display:none; } }
+.card-body .meta { display:flex; align-items:center; gap:9px; }
+.card-body svg { color:#a56630; }
+.radar svg { color:#346f66; }
+.roadmap svg { color:#916024; }
+[data-theme="dark"] .card-body svg { color:#efc78d; }
+.card .project-credit { border-color:#c89358; }
+@media(prefers-reduced-motion:no-preference) {
+  .profile-overview { animation:arrival .58s ease-out; }
+  @keyframes arrival { from { opacity:0; transform:translateY(8px); } }
+  #work article { transition:transform .22s ease, box-shadow .22s ease; }
+  @media(hover:hover) {
+    #work article:hover { transform:translateY(-3px); box-shadow:0 8px 22px #13281f18; }
+  }
+  @supports(animation-timeline:scroll()) {
+    html::after { content:""; position:fixed; inset:0 0 auto; height:3px; background:linear-gradient(90deg,#bd8145,#efca8d); pointer-events:none; z-index:50; transform-origin:left; animation:reading linear both; animation-timeline:scroll(root); }
+    @keyframes reading { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+  }
+}
+
+/* Warm botanical lighting accents, without changing the compact layout. */
+.hero {
+  background:radial-gradient(ellipse at 95% 9%,#cf9c591f 0%,transparent 42%),
+             radial-gradient(ellipse at 60% 110%,#7fb7a31c 0%,transparent 48%),
+             linear-gradient(115deg,#193b30 45%,#295245);
+  box-shadow:inset 0 0 0 1px #e7c08d24,0 3px 18px #28483a18;
+}
+#name em { text-shadow:0 0 18px #b9e4df36; }
+.brand .brand-mark img { filter:drop-shadow(0 0 4px #dca65e80); }
+.hero .profile-card {
+  border-color:#c4b1819c;
+  box-shadow:0 0 21px #edbf7b27,inset 0 0 13px #f6d19b16;
+}
+.profile-bougainvillea { opacity:.75; }
+.profile-photo { box-shadow:0 0 0 1px #f2d69b55,0 0 12px #f5c27c30; }
+.hero .button { box-shadow:0 0 13px #cce8b73c, inset 0 1px 0 #ffffff45; }
+.hero-download { box-shadow:inset 0 0 9px #d9e5c80a; }
+main h2::after { box-shadow:0 0 9px #d7a45b55; }
+@media (hover:hover) {
+  .hero .button:hover { box-shadow:0 0 20px #e8efb87a; }
+  .hero-download:hover { border-color:#f1d09c; box-shadow:0 0 12px #f1cb852a; }
+  #work article:hover { border-color:#d1b183; box-shadow:0 7px 21px #a8783626; }
+  .cert-card:hover, .lab-implementations article:hover { border-color:#cbb78c; }
+}
+[data-theme="dark"] .hero { box-shadow:inset 0 0 0 1px #c6a7774f,0 0 27px #d9ab6530; }
+[data-theme="dark"] .hero .profile-card { box-shadow:0 0 22px #e1b16f40,inset 0 0 14px #ffc77b19; }
+[data-theme="dark"] main h2::after { box-shadow:0 0 11px #eac17c8c; }
+[data-theme="dark"] #work article:hover { box-shadow:0 0 19px #e2b67340; }
+@media (prefers-reduced-motion:no-preference) {
+  .hero .button, .hero-download { transition:background .18s ease,border-color .18s ease,box-shadow .18s ease; }
+}
+@media print { .hero, .hero .profile-card, .hero .button, .profile-photo { box-shadow:none; } #name em { text-shadow:none; } }
+
+</style>
+</head>
+<body id="top">
+<div class="site-frame">
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header>
+<a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><img class="brand-icon" src="lantern.png" width="36" height="36" alt=""></span> Claire Torrez</a>
+<button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" hidden>Menu</button>
+<nav id="main-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#notes">Lab notes</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Connect</a></nav>
+<div class="header-tools">
+<button class="search-trigger" type="button" aria-label="Search portfolio" aria-haspopup="dialog" hidden></button>
+<button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden><span aria-hidden="true"></span></button>
+</div>
+</header>
+<dialog id="search-dialog" aria-label="Search portfolio">
+<div class="search-bar">
+<input type="search" aria-label="Search portfolio" placeholder="Search portfolio" autofocus>
+<button class="search-close" aria-label="Close search" type="button">×</button>
+</div>
+<div id="search-results"></div>
+</dialog>
+<main id="main">
+<section class="hero" aria-labelledby="name">
+<div>
+<h1 id="name"><span>Claire</span> <em>Torrez</em></h1>
+<p class="role">IT Audit &amp; Technology Risk Professional</p>
+<p class="lead">I specialize in IT audit, technology risk, and cybersecurity compliance, with a focus on <strong>cloud assurance, automated control testing, and GRC engineering</strong>.</p>
+<div class="links"><a class="button" href="https://github.com/clairetorrez">View GitHub</a><a class="hero-download" href="Claire-Torrez-Resume.pdf" download>Download resume</a><a href="#work">Explore my work</a></div>
+</div>
+<aside class="profile-card" aria-label="Professional profile">
+<span class="profile-bougainvillea" aria-hidden="true"></span>
+<span class="hero-petal" aria-hidden="true"></span>
+<div class="profile-overview"><span class="portrait-sparkle"><img class="profile-photo" src="claire-torrez.webp" width="96" height="96" alt="Claire Torrez"></span><dl class="profile-facts"><div><dt>Experience</dt><dd>6+ years</dd></div><div><dt>Based in</dt><dd>San Diego, CA</dd></div></dl></div>
+<ul class="skills" role="list" aria-label="Focus areas"><li>IT audit</li><li>Technology risk</li><li>Cloud assurance</li><li>GRC engineering</li><li>Compliance as code</li><li>Automated control testing</li><li>Continuous monitoring</li><li>Evidence automation</li></ul>
+</aside>
+</section>
+<section id="about" aria-labelledby="about-title">
+<h2 id="about-title">About</h2>
+<div class="about-copy">
+<p>I'm an IT audit, technology risk, and cybersecurity compliance specialist, advising clients on CMMC, FedRAMP, ISO 27001, HIPAA, and SOC 2.</p>
+<p>My experience includes security control assessments, audit readiness, Salesforce consulting, quality assurance, and regulated system validation across healthcare, life sciences, and pharmaceutical industries, as well as supporting federal and public sector initiatives.</p>
+<p>My interests lie at the intersection of IT audit, cloud assurance, and GRC engineering, with a focus on compliance as code, automated control testing, continuous monitoring, and evidence automation. I also develop technical projects and resources for the GRC community.</p>
+<p>I'm pursuing a master's in Cybersecurity Analytics and Operations at Penn State, with a focus on AI governance and assurance.</p>
+</div>
+</section>
+<section id="work">
+<h2>Projects</h2>
+<article class="featured-project" aria-labelledby="itgc-title">
+<a class="project-preview" href="https://github.com/clairetorrez/itgc-testing/blob/main/itgc-testing-workbook.xlsx"><img src="itgc-preview.webp" width="760" height="428" alt="Excerpt from the IT general controls testing workbook" loading="lazy" decoding="async"></a>
+<div class="featured-copy">
+<p class="meta">Featured case study</p>
+<h3 id="itgc-title">IT General Controls Testing</h3>
+<p>I tested 10 IT controls and documented the evidence behind each pass or fail decision. The workbook includes eight manual tests and two automated checks.</p>
+<ul class="skills" role="list" aria-label="Skills used"><li>ITGC testing</li><li>Audit workpapers</li><li>Linux</li><li>Python</li></ul>
+<div class="card-links"><a href="https://github.com/clairetorrez/itgc-testing/blob/main/itgc-testing-workbook.xlsx">View workbook</a><a href="https://github.com/clairetorrez/itgc-testing/blob/main/workpapers/AC-01-access-removal.md">Sample workpaper</a><a href="https://github.com/clairetorrez/itgc-testing">View repo</a></div>
+<details class="case-details">
+<summary>Read the case study</summary>
+<dl>
+<dt>Scope and method</dt><dd>Reviewed 10 fictional control designs. Ran eight manual operating tests against fictional records and two automated checks against saved output from one Ubuntu 24.04 lab VM.</dd>
+<dt>Results</dt><dd>The simulated offboarding workpaper records a late access removal. The Ubuntu baseline showed 93 pending standard security updates and an inactive audit logging service.</dd>
+<dt>Evidence limits</dt><dd>The Ubuntu output supports a conclusion about that host at collection time. Testing patch deadlines across a fleet would require a complete inventory and evidence of release and installation dates.</dd>
+<dt>Reproduce the checks</dt><dd>Run <code>python3 evaluate_linux.py</code> against the saved outputs. Compare the generated results with the <a href="https://github.com/clairetorrez/itgc-testing/tree/main/evidence/linux">Linux evidence and results</a>.</dd>
+</dl>
+</details>
+</div>
+</article>
+<div class="cards">
+<article class="card hub">
+<div class="card-body"><p class="meta"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5Z M8 12l3 3 5-6"/></svg>Federal compliance</p><h3>CMMC Practitioner Hub</h3><p>A field guide for scoping CUI, mapping shared controls, and gathering CMMC assessment evidence.</p><ul class="skills" aria-label="Skills used" role="list"><li>CUI scoping</li><li>Control mapping</li><li>Evidence readiness</li><li>Regulatory research</li></ul><div class="card-links"><a href="https://cmmc-practitioner-hub.vercel.app/">Visit practitioner hub <span aria-hidden="true">↗</span></a><a href="https://github.com/clairetorrez/cmmc-practitioner-hub">Private repo</a></div></div>
+</article>
+<article class="card radar">
+<div class="card-body"><p class="meta"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9 M17 12a5 5 0 1 1-5-5 M12 12l9-9"/></svg>Resource discovery</p><h3>Cyber GRC Radar</h3><p>A feed that uses GitHub Actions to find and recheck training discounts and career opportunities.</p><ul class="skills" aria-label="Skills used" role="list"><li>GitHub Actions</li><li>Source validation</li><li>Content curation</li></ul><div class="card-links"><a href="https://cybergrc-radar.vercel.app/">Explore the feed <span aria-hidden="true">↗</span></a><a href="https://github.com/clairetorrez/cybergrc-radar">View repo</a></div></div>
+</article>
+<article class="card roadmap">
+<div class="card-body"><p class="meta"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 19h11a4 4 0 0 0 0-8H7a3 3 0 0 1 0-6h10 M15 2l3 3-3 3 M3 19a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0"/></svg>GRC engineering</p><h3>GRC Engineering Roadmap</h3><p>A six-level study plan that connects GRC lessons and labs with milestones learners can track.</p><p class="project-credit">The <a href="https://grcengclub.com/career-ladder">GRC Engineering Club</a> credits this tracker as the starting point for its six-level learning ladder.</p><ul class="skills" aria-label="Skills used" role="list"><li>Curriculum design</li><li>Progress tracking</li><li>JavaScript</li></ul><div class="card-links"><a href="https://grc-engineering-roadmap.vercel.app/">Explore roadmap <span aria-hidden="true">↗</span></a><a href="https://github.com/clairetorrez/grc-engineering-roadmap">View repo</a></div></div>
+</article>
+
+
+
+</div>
+</section>
+<section id="notes" aria-labelledby="cgep-title">
+<div class="section-heading"><h2 id="cgep-title">Lab notes</h2><a class="notes-repo" href="https://github.com/clairetorrez/cgep-labs">View CGE-P repo</a></div>
+<aside class="learning-update" aria-labelledby="grcmas-title">
+<h3 id="grcmas-title">30 Days of GRCmas</h3>
+<details><summary>Read study notes</summary>
+<p>I proposed 30 Days of GRCmas to encourage GRC Engineering Club members to develop consistent learning habits through three daily learning activities. The challenge grew into a dedicated Slack channel with 48 members, where participants share daily posts and learning updates.</p>
+<p>My studies have focused on bridging traditional GRC and IT audit with technical security engineering. Alongside CISSP preparation, I have built AWS and GCP security baselines, implemented policy-as-code, developed CI/CD compliance gates, tested IT general controls, and automated audit evidence collection and verification. I have also explored cryptography, blockchain, AI governance, and third-party risk management.</p>
+</details>
+</aside>
+<div class="lab-implementations">
+<article><p class="meta">Lab 2.3</p><h3>Compliant AWS S3 storage</h3><details><summary>Read lab note</summary><p><strong>What I built.</strong> Built a Terraform storage baseline with encryption, public access restrictions, logging, and versioning.</p><p><strong>What I learned.</strong> Put encryption, access restrictions, and logging in the module so each consumer starts with the same baseline. A Terraform plan can show the intended settings before deployment.</p><a href="https://github.com/clairetorrez/cgep-labs/tree/main/terraform/primitives/compliant-s3">Terraform configuration</a></details></article>
+<article><p class="meta">Lab 2.4</p><h3>Compliant Google Cloud Storage</h3><details><summary>Read lab note</summary><p><strong>What I built.</strong> Built a reusable bucket module that enforces public access prevention, uniform access, versioning, and customer-managed encryption.</p><p><strong>What I learned.</strong> A module can enforce baseline protections while still letting callers choose their project and environment. Keeping required labels separate from custom labels prevents callers from overriding the required ones.</p><a href="https://github.com/clairetorrez/cgep-labs/blob/main/terraform/modules/compliant-gcs-bucket/main.tf">Module source</a></details></article>
+<article><p class="meta">Lab 2.5</p><h3>Evidence vault</h3><details><summary>Read lab note</summary><p><strong>What I built.</strong> Built a capture script that packages Terraform evidence with a timestamped SHA-256 manifest for vault storage.</p><p><strong>What I learned.</strong> A timestamped manifest records what was captured and helps detect later changes. Keep the manifest with the bundle so a reviewer can check the files against their original hashes.</p><a href="https://github.com/clairetorrez/cgep-labs/blob/main/scripts/capture-evidence.sh">Capture script</a></details></article>
+<article><p class="meta">Lab 3.3</p><h3>Rego compliance policies</h3><details><summary>Read lab note</summary><p><strong>What I built.</strong> Wrote policies for encryption, public access, and required labels. The policy catalog maps each rule to its control and remediation.</p><p><strong>What I learned.</strong> Keep each policy tied to a specific control and a clear remediation. A failed check should tell a reviewer what setting needs to change.</p><a href="https://github.com/clairetorrez/cgep-labs/blob/main/policies/README.md">Policy catalog</a></details></article>
+<article><p class="meta">Lab 3.4</p><h3>Terraform policy gate</h3><details><summary>Read lab note</summary><p><strong>What I built.</strong> Built an AWS-specific Conftest gate that checks Terraform plans and records machine-readable results.</p><p><strong>What I learned.</strong> A passing gate can be misleading if none of its rules match the input. Run the AWS rules against an AWS plan and keep the JSON results so a reviewer can see what ran.</p><a href="https://github.com/clairetorrez/cgep-labs/blob/main/scripts/policy-gate.sh">Gate script</a></details></article>
+<article><p class="meta">Lab 4.3</p><h3>CI evidence pipeline</h3><details><summary>Read lab note</summary><p><strong>What I built.</strong> Added a GitHub Actions workflow that runs Terraform, Conftest, and tfsec and uploads the resulting evidence as a build artifact.</p><p><strong>What I learned.</strong> A CI gate is easier to review when it preserves both the plan and the scan results. Those artifacts show what the checks evaluated even after the workflow ends.</p><a href="https://github.com/clairetorrez/cgep-labs/blob/main/.github/workflows/grc-gate.yml">Workflow source</a></details></article>
+<article><p class="meta">Lab 4.4</p><h3>Evidence chain of custody</h3><details><summary>Read lab note</summary><p><strong>What I built.</strong> Extended my evidence pipeline to sign bundles with Cosign and GitHub OIDC, store them in the Lab 2.5 vault, and verify the chain of custody.</p><p><strong>What I learned.</strong> A signature ties the bundle to the workflow identity and helps a reviewer check whether the evidence changed after signing.</p><a href="https://github.com/clairetorrez/cgep-labs/blob/main/WRITEUP.md">View Lab 4.4 write-up</a></details></article>
+<article><p class="meta">Lab 5.2</p><h3>AWS security services baseline</h3><details><summary>Read lab note</summary><p><strong>What I built.</strong> Deployed CloudTrail and Security Hub with Terraform, enabled NIST 800-53 Rev. 5 and AWS Foundational Security Best Practices, and captured 15 security findings as JSON audit evidence. Mapped the services to NIST controls and destroyed all nine managed resources after collecting evidence.</p><p><strong>What I learned.</strong> Cloud-native services can generate evidence between deployments. An empty findings response does not prove compliance: check subscription status and allow time for evaluations. Even without the optional AWS Config recorder, Security Hub eventually reported a configuration gap and other findings.</p><a href="https://github.com/clairetorrez/cgep-labs/tree/main/terraform/baselines/aws">Terraform configuration and control mappings</a></details></article>
+<article><p class="meta">Lab 5.4</p><h3>GCP security services baseline</h3><details><summary>Read lab note</summary><p><strong>What I built.</strong> Deployed Workload Identity Federation and Data Access audit logging with Terraform, scoped GitHub OIDC access to my repository, and captured nine audit logging settings across Cloud Storage, KMS, and IAM as JSON evidence. Defined three Organization Policies in code but did not deploy them because my project has no Organization. Destroyed all eight managed resources after collecting evidence.</p><p><strong>What I learned.</strong> Federated identities replace persistent service account keys with temporary credentials. Data Access logging must be explicitly configured for these services, and Organization Policies can prevent insecure changes at the API level. The GitHub authentication step passed, but the storage listing returned no matching objects, so the full workflow did not pass.</p><a href="https://github.com/clairetorrez/cgep-labs/tree/main/terraform/baselines/gcp">Terraform configuration</a><br><a href="https://github.com/clairetorrez/cgep-labs/blob/main/evidence/lab-5-4/iam-policy.json">Audit logging evidence</a></details></article>
+</div>
+</section>
+<section id="skills" aria-labelledby="skills-title">
+<h2 id="skills-title">Skills and tooling</h2>
+<div class="skill-groups">
+<div class="skill-row"><h3>Consulting and delivery</h3><ul class="skills" role="list"><li>Client advisory</li><li>Stakeholder workshops</li><li>Business analysis</li><li>Requirements traceability</li><li>Delivery roadmaps</li></ul></div>
+<div class="skill-row"><h3>GRC and compliance</h3><ul class="skills" role="list"><li>CMMC</li><li>FedRAMP</li><li>NIST SP 800-53</li><li>NIST SP 800-171</li><li>SOC 2</li><li>HIPAA</li><li>ISO 27001</li><li>Control mapping</li><li>SSPs and POA&amp;Ms</li></ul></div>
+<div class="skill-row"><h3>IT audit and assurance</h3><ul class="skills" role="list"><li>Security control assessments</li><li>ITGC testing</li><li>Evidence validation</li><li>Gap assessments</li><li>Remediation planning</li></ul></div>
+<div class="skill-row"><h3>QA and Salesforce</h3><ul class="skills" role="list"><li>Salesforce implementation</li><li>QA leadership</li><li>User acceptance testing</li><li>Defect management</li><li>Regulated system validation</li></ul></div>
+<div class="skill-row"><h3>Cloud security projects</h3><ul class="skills" role="list"><li>AWS S3</li><li>AWS IAM</li><li>CloudTrail</li><li>Security Hub</li><li>Google Cloud Storage</li><li>Terraform</li></ul></div>
+<div class="skill-row"><h3>Engineering projects and tooling</h3><ul class="skills" role="list"><li>Python</li><li>Bash</li><li>Linux</li><li>Git</li><li>GitHub Actions</li><li>OPA/Rego</li><li>Conftest</li><li>tfsec</li><li>Cosign</li><li>OIDC</li><li>Evidence integrity</li></ul></div>
+</div>
+</section>
+<section id="resume" aria-labelledby="experience">
+<div class="section-heading"><h2 id="experience">Experience</h2><a class="button resume-download" href="Claire-Torrez-Resume.pdf" download>Download resume (PDF)</a></div>
+<div class="timeline">
+<article class="timeline-entry">
+<p class="timeline-date">Oct 2025 to present</p><div class="timeline-panel">
+<details class="experience-card">
+<summary><span class="experience-title">Cyber Defense and Readiness Consultant</span><span class="experience-org">Fortreum · Full time</span><span class="experience-overview">Advise clients in regulated industries on implementing security controls, preparing for audits, and addressing gaps across multiple compliance frameworks.</span></summary>
+<ul class="job-details">
+<li>Conduct security control gap assessments for defense-sector clients pursuing CMMC, NIST SP 800-171, and FedRAMP readiness. Document findings and recommend remediation.</li>
+<li>Lead interviews and working sessions to understand how teams implement controls. Collect and validate evidence, record decisions, and maintain assessment workpapers.</li>
+<li>Review dozens of client deliverables, including assessment reports, system security plans, plans of action and milestones, policies, procedures, and evidence packages.</li>
+<li>Build assessment templates and procedures, recommend corrections to control documentation, and coordinate deliverables with project managers and consulting teams.</li>
+</ul>
+</details>
+<ul class="skills experience-skills" role="list" aria-label="Skills used"><li>CMMC</li><li>FedRAMP</li><li>Control mapping</li><li>Evidence validation</li></ul></div></article>
+<article class="timeline-entry">
+<p class="timeline-date">Aug 2023 to Oct 2025</p><div class="timeline-panel">
+<details class="experience-card">
+<summary><span class="experience-title">Product Analyst</span><span class="experience-org">Salesforce · Contract</span><span class="experience-overview">Led several product workstreams for a ring-fenced Salesforce environment supporting U.S. federal and public sector operations. Also led user acceptance testing for applications in the secure environment.</span></summary>
+<ul class="job-details">
+<li>Supported nine workstreams in a migration to a ring-fenced Salesforce environment that separated U.S. federal and public sector operations and supported CMMC readiness.</li>
+<li>Partnered with business and technical teams to translate security requirements into workflows, user stories, and a delivery roadmap for the migration.</li>
+<li>Led user acceptance testing for applications in the secure environment, defining test scenarios and sign-off criteria and coordinating final acceptance with stakeholders.</li>
+</ul>
+</details>
+<ul class="skills experience-skills" role="list" aria-label="Skills used"><li>Security requirements</li><li>Product roadmaps</li><li>User acceptance testing</li></ul></div></article>
+<article class="timeline-entry">
+<p class="timeline-date">Mar 2022 to Aug 2023</p><div class="timeline-panel">
+<details class="experience-card">
+<summary><span class="experience-title">Salesforce Consultant II</span><span class="experience-org">Komodo Health · Full time</span><span class="experience-overview">Business analysis, consulting, and QA leadership for Salesforce implementations serving healthcare, life sciences, and pharmaceutical clients.</span></summary>
+<p class="role-dates">Highlights from both Komodo Health roles</p>
+<ul class="job-details">
+<li>Delivered 15+ Salesforce implementations for healthcare, pharmaceutical, and life sciences clients. Worked with client stakeholders on HIPAA and GDPR requirements.</li>
+<li>Supported validation against 21 CFR Part 11, Annex 11, and GAMP 5 by developing requirements traceability matrices, test plans, and quality reports.</li>
+<li>Owned defect management and audit evidence collection across teams. Improved testing workflows and documentation to make validation more efficient.</li>
+</ul>
+</details>
+<ul class="skills experience-skills" role="list" aria-label="Skills used"><li>Salesforce implementation</li><li>QA leadership</li><li>Regulated validation</li></ul></div></article>
+<article class="timeline-entry">
+<p class="timeline-date">Jan 2020 to Mar 2022</p><div class="timeline-panel">
+<div class="experience-card experience-static">
+<span class="experience-title">Salesforce Consultant</span>
+<span class="experience-org">Komodo Health · Full time</span>
+</div>
+<ul class="skills experience-skills" role="list" aria-label="Skills used"><li>Business analysis</li><li>Requirements traceability</li><li>Salesforce implementation</li></ul></div></article>
+</div>
+</section>
+<section id="certifications" aria-labelledby="cert-title">
+<h2 id="cert-title">Education and certifications</h2>
+<div class="credentials-layout">
+<div class="education-panel"><h3>Education</h3>
+<article class="degree"><h4>Penn State University</h4><p>Master of Professional Studies (MPS), Cybersecurity Analytics and Operations</p><p class="meta">In progress · Aug 2026 to expected Aug 2028</p></article>
+<article class="degree"><h4>Excelsior University</h4><p>Bachelor of Science, Natural Science</p><p class="meta">Aug 2013 to May 2017</p></article>
+</div>
+<div class="certifications-panel"><h3>Certifications</h3>
+<div class="cert-group"><h3>Governance, risk &amp; compliance</h3><ul class="cert-grid" role="list">
+<li class="cert-card"><div class="cert-label"><img class="cert-badge" src="https://cert.grcengclub.com/logo.jpeg" alt="" width="52" height="52" loading="lazy" decoding="async"><div><h4>Certified GRC Engineer, Auditor Specialty (CGE-AUD)</h4><p class="meta">GRC Engineering Club</p></div></div><a href="https://cert.grcengclub.com/verify/cgeaud-c6310db0-b9be-cfe3-1581-5dcf4de9137e" aria-label="Verify Certified GRC Engineer, Auditor Specialty (CGE-AUD)">Verify</a></li>
+<li class="cert-card"><div class="cert-label"><img class="cert-badge" src="https://images.credly.com/size/340x340/images/730bda7d-a561-4213-94dc-8dcaa0f83aa4/blob" alt="" width="52" height="52" loading="lazy" decoding="async"><div><h4>ISO/IEC 27701:2025 Lead Auditor</h4><p class="meta">Mastermind Assurance</p></div></div><a href="https://www.credly.com/badges/eb6fb9f1-3428-4b3f-9610-6faf4554f980/public_url" aria-label="Verify ISO/IEC 27701:2025 Lead Auditor">Verify</a></li>
+<li class="cert-card"><div class="cert-label"><img class="cert-badge" src="https://badges.parchment.com/public/assertions/L9E43uAJQme0HYEAMO0sQw/image" alt="" width="52" height="52" loading="lazy" decoding="async"><div><h4>CMMC Registered Practitioner (RP)</h4><p class="meta">The Cyber AB</p></div></div><a href="https://badges.parchment.com/public/assertions/L9E43uAJQme0HYEAMO0sQw" aria-label="Verify CMMC Registered Practitioner (RP)">Verify</a></li>
+</ul></div>
+<div class="cert-group"><h3>Cloud</h3><ul class="cert-grid" role="list">
+<li class="cert-card"><div class="cert-label"><img class="cert-badge" src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="" width="52" height="52" loading="lazy" decoding="async"><div><h4>AWS Certified Cloud Practitioner</h4><p class="meta">Amazon Web Services</p></div></div><a href="https://www.credly.com/badges/360a6498-c014-4125-a533-a97718b5acaa" aria-label="Verify AWS Certified Cloud Practitioner">Verify</a></li>
+<li class="cert-card"><div class="cert-label"><img class="cert-badge" src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" alt="" width="52" height="52" loading="lazy" decoding="async"><div><h4>Microsoft Certified: Azure Fundamentals (AZ-900)</h4><p class="meta">Microsoft</p></div></div><a href="https://learn.microsoft.com/en-gb/users/clairetorrez-4084/credentials/43ca0d88b1b393c8" aria-label="Verify Microsoft Certified: Azure Fundamentals (AZ-900)">Verify</a></li>
+</ul></div>
+</div>
+</div>
+</section>
+<section id="activity" aria-labelledby="activity-title">
+<div class="section-heading"><h2 id="activity-title">Recent work on GitHub</h2><a href="https://github.com/clairetorrez">View GitHub profile</a></div>
+<ul class="activity-list" role="list">
+<li data-public-repo="cybergrc-radar"><span>Cyber GRC Radar</span><a href="https://github.com/clairetorrez/cybergrc-radar/commit/5ebc74ad9736fe1c96b80d2dc88956ce6ca8ef53"><time datetime="2026-12-11T08:05:12Z">Dec 11, 2026</time><span class="activity-label">View commit</span></a></li>
+<li data-public-repo="itgc-testing"><span>IT General Controls Testing</span><a href="https://github.com/clairetorrez/itgc-testing/commit/80884882be2f1cddc14d0fb13b27bb73b97b8a0b"><time datetime="2026-12-03T22:25:34Z">Dec 3, 2026</time><span class="activity-label">View commit</span></a></li>
+<li data-public-repo="cgep-labs"><span>CGE-P Labs</span><a href="https://github.com/clairetorrez/cgep-labs/commit/5a020e0f5ff2baa06d94ef2569b790ffc689dd58"><time datetime="2026-12-03T21:37:54Z">Dec 3, 2026</time><span class="activity-label">View commit</span></a></li>
+</ul>
+</section>
+<section id="contact" aria-labelledby="connect-title">
+<div class="connect-panel">
+<div><h2 id="connect-title">Let’s connect</h2>
+<p>Reach out on LinkedIn to talk security compliance, IT audit, or GRC engineering.</p></div>
+<div class="connect-actions"><a href="https://www.linkedin.com/in/clairetorrez/">LinkedIn</a><a href="https://github.com/clairetorrez">GitHub</a></div>
+</div>
+</section>
+</main>
+</div>
+<footer class="site-footer">
+<div class="wrap footer-layout">
+<div class="footer-identity"><p class="footer-name"><img src="lantern.png" width="32" height="32" alt=""> Claire Torrez</p><p>IT Audit &amp; Technology Risk Professional</p></div>
+<nav aria-labelledby="footer-menu-title"><h2 id="footer-menu-title">Quick links</h2><ul role="list"><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#work">Projects</a></li><li><a href="#notes">Lab notes</a></li><li><a href="#skills">Skills</a></li><li><a href="#certifications">Certifications</a></li></ul></nav>
+<div class="footer-connect"><h2><a href="#contact">Connect</a></h2><div><a href="https://www.linkedin.com/in/clairetorrez/">LinkedIn</a><a href="https://github.com/clairetorrez">GitHub</a></div></div>
+<div class="footer-bottom"><span>© 2026 Claire Torrez</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+</div>
+</footer>
+</div>
+<script>
+const menuButton = document.querySelector('.menu-toggle');
+const mainNav = document.querySelector('#main-nav');
+function setMenu(open) {
+  menuButton.setAttribute('aria-expanded', String(open));
+  menuButton.textContent = open ? 'Close' : 'Menu';
+}
+menuButton.hidden = false;
+menuButton.addEventListener('click', () => setMenu(menuButton.getAttribute('aria-expanded') !== 'true'));
+mainNav.addEventListener('click', () => setMenu(false));
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
+    setMenu(false);
+    menuButton.focus();
+  }
+});
+
+const searchDialog = document.querySelector('#search-dialog');
+const searchTrigger = document.querySelector('.search-trigger');
+const searchField = searchDialog.querySelector('input');
+const results = document.querySelector('#search-results');
+const sections = [...document.querySelectorAll('main section[id]')];
+
+function renderMatches() {
+  const query = searchField.value.trim().toLowerCase();
+  results.replaceChildren();
+  for (const section of sections) {
+    const heading = section.querySelector('h2').textContent;
+    const items = [...section.querySelectorAll('article, .learning-update, .skill-row, .cert-card')];
+    const targets = !query || heading.toLowerCase().includes(query) || !items.length ? [section] : items;
+    for (const target of targets) {
+      if (!target.textContent.toLowerCase().includes(query)) continue;
+      const button = document.createElement('button');
+      const title = target.querySelector('h3, h4, .experience-title')?.textContent;
+      button.textContent = target === section || !title ? heading : heading + ' · ' + title;
+      button.onclick = () => {
+        searchDialog.close();
+        if (target !== section) target.querySelectorAll('details').forEach(detail => detail.open = true);
+        target.tabIndex = -1;
+        target.focus({preventScroll:true});
+        target.scrollIntoView({block:'center'});
+      };
+      results.append(button);
+    }
+  }
+  if (!results.childElementCount) {
+    const message = document.createElement('p');
+    message.setAttribute('role', 'status');
+    message.textContent = 'No matches. Try another keyword.';
+    results.append(message);
+  }
+}
+
+searchTrigger.hidden = false;
+searchTrigger.onclick = () => {
+  setMenu(false);
+  searchField.value = '';
+  renderMatches();
+  searchDialog.showModal();
+};
+searchField.oninput = renderMatches;
+searchField.onkeydown = event => {
+  if (event.key === 'Enter') results.querySelector('button')?.click();
+};
+searchDialog.querySelector('.search-close').onclick = () => searchDialog.close();
+
+const themeButton = document.querySelector('.theme-toggle');
+const systemTheme = matchMedia('(prefers-color-scheme: dark)');
+const root = document.documentElement;
+
+function syncTheme() {
+  const theme = root.dataset.theme || (systemTheme.matches ? 'dark' : 'light');
+  root.dataset.theme = theme;
+  themeButton.setAttribute('aria-pressed', String(theme === 'dark'));
+}
+
+syncTheme();
+themeButton.hidden = false;
+themeButton.addEventListener('click', () => {
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  syncTheme();
+  try { localStorage.setItem('portfolio-theme', root.dataset.theme); } catch {}
+});
+
+const hero = document.querySelector('.hero');
+const petal = hero.querySelector('.hero-petal');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+
+function releasePetal() {
+  hero.removeEventListener('pointerenter', releasePetal);
+  hero.removeEventListener('focusin', releasePetal);
+  if (!reducedMotion.matches) petal.classList.add('is-drifting');
+}
+
+hero.addEventListener('pointerenter', releasePetal);
+hero.addEventListener('focusin', releasePetal);
+</script>
+<script>
+const publicActivity = document.querySelector('.activity-list');
+const activityDate = new Intl.DateTimeFormat('en-US', {month:'short', day:'numeric', year:'numeric', timeZone:'UTC'});
+
+async function refreshPublicCommit(item) {
+  const repo = item.dataset.publicRepo;
+  const response = await fetch('https://api.github.com/repos/clairetorrez/' + repo + '/commits?per_page=1', {
+    signal: AbortSignal.timeout(4500)
+  });
+  if (!response.ok) return;
+  const [entry] = await response.json();
+  const date = new Date(entry?.commit?.committer?.date);
+  if (!/^[0-9a-f]{40}$/.test(entry?.sha || '') || Number.isNaN(date.valueOf())) return;
+  const time = item.querySelector('time');
+  if (date < new Date(time.dateTime)) return;
+  time.dateTime = date.toISOString();
+  time.textContent = activityDate.format(date);
+  item.querySelector('a').href = 'https://github.com/clairetorrez/' + repo + '/commit/' + entry.sha;
+}
+
+Promise.allSettled([...publicActivity.children].map(refreshPublicCommit)).then(() => {
+  const items = [...publicActivity.children];
+  items.sort((a,b) => b.querySelector('time').dateTime.localeCompare(a.querySelector('time').dateTime));
+  for (const item of items) publicActivity.append(item);
+});
+</script>
+</body>
+</html>
