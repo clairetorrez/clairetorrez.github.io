@@ -549,6 +549,11 @@ main h2::after { box-shadow:0 0 9px #d7a45b55; }
 }
 @media print { .hero, .hero .profile-card, .hero .button, .profile-photo { box-shadow:none; } #name em { text-shadow:none; } }
 
+/* Keep the featured case study compact and balance the four project cards. */
+#work .featured-project { grid-template-columns: minmax(0, 1fr); }
+#work .featured-copy { padding: .9rem 1rem; }
+#work .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 550px) { #work .cards { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body id="top">
@@ -598,7 +603,6 @@ main h2::after { box-shadow:0 0 9px #d7a45b55; }
 <section id="work">
 <h2>Projects</h2>
 <article class="featured-project" aria-labelledby="itgc-title">
-<a class="project-preview" href="https://github.com/clairetorrez/itgc-testing/blob/main/itgc-testing-workbook.xlsx"><img src="itgc-preview.webp" width="760" height="428" alt="Excerpt from the IT general controls testing workbook" loading="lazy" decoding="async"></a>
 <div class="featured-copy">
 <p class="meta">Featured case study</p>
 <h3 id="itgc-title">IT General Controls Testing</h3>
