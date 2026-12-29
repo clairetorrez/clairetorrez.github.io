@@ -2,7 +2,7 @@
 
 [View the live portfolio](https://clairetorrez.github.io/)
 
-A portfolio of my work in cybersecurity compliance, IT audit, and GRC engineering. It includes project previews, an experience timeline, a downloadable resume, and certification verification links.
+A portfolio of my work in IT audit, technology risk, cybersecurity GRC, and cloud assurance. It connects my federal control-assessment work at Fortreum with regulated Salesforce implementations and early QA program leadership. Projects distinguish professional work from hands-on engineering labs, and the site includes experience, education, and earned certification details.
 
 ## Selected projects
 
