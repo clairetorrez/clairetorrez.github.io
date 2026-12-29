@@ -554,6 +554,9 @@ main h2::after { box-shadow:0 0 9px #d7a45b55; }
 #work .featured-copy { padding: .9rem 1rem; }
 #work .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (max-width: 550px) { #work .cards { grid-template-columns: 1fr; } }
+@media(min-width:1001px) { .certifications-panel .cert-grid.grc-cert-grid { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+@media(min-width:531px) and (max-width:1000px) { .certifications-panel .cert-grid.grc-cert-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+.cert-status { display:flex; align-items:center; min-height:44px; margin-top:auto; font-size:.88rem; font-weight:700; color:var(--muted); }
 </style>
 </head>
 <body id="top">
@@ -737,14 +740,12 @@ main h2::after { box-shadow:0 0 9px #d7a45b55; }
 <article class="degree"><h4>Excelsior University</h4><p>Bachelor of Science, Natural Science</p><p class="meta">Aug 2013 to May 2017</p></article>
 </div>
 <div class="certifications-panel"><h3>Certifications</h3>
-<div class="cert-group"><h3>Governance, risk &amp; compliance</h3><ul class="cert-grid" role="list">
+<div class="cert-group"><h3>Governance, risk &amp; compliance</h3><ul class="cert-grid grc-cert-grid" role="list">
 <li class="cert-card"><div class="cert-label"><img class="cert-badge" src="https://cert.grcengclub.com/logo.jpeg" alt="" width="52" height="52" loading="lazy" decoding="async"><div><h4>Certified GRC Engineer, Auditor Specialty (CGE-AUD)</h4><p class="meta">GRC Engineering Club</p></div></div><a href="https://cert.grcengclub.com/verify/cgeaud-c6310db0-b9be-cfe3-1581-5dcf4de9137e" aria-label="Verify Certified GRC Engineer, Auditor Specialty (CGE-AUD)">Verify</a></li>
 <li class="cert-card"><div class="cert-label"><img class="cert-badge" src="https://images.credly.com/size/340x340/images/730bda7d-a561-4213-94dc-8dcaa0f83aa4/blob" alt="" width="52" height="52" loading="lazy" decoding="async"><div><h4>ISO/IEC 27701:2025 Lead Auditor</h4><p class="meta">Mastermind Assurance</p></div></div><a href="https://www.credly.com/badges/eb6fb9f1-3428-4b3f-9610-6faf4554f980/public_url" aria-label="Verify ISO/IEC 27701:2025 Lead Auditor">Verify</a></li>
 <li class="cert-card"><div class="cert-label"><img class="cert-badge" src="https://badges.parchment.com/public/assertions/L9E43uAJQme0HYEAMO0sQw/image" alt="" width="52" height="52" loading="lazy" decoding="async"><div><h4>CMMC Registered Practitioner (RP)</h4><p class="meta">The Cyber AB</p></div></div><a href="https://badges.parchment.com/public/assertions/L9E43uAJQme0HYEAMO0sQw" aria-label="Verify CMMC Registered Practitioner (RP)">Verify</a></li>
+<li class="cert-card"><div class="cert-label"><div><h4>CMMC Certified Professional (CCP)</h4><p class="meta">The Cyber AB</p></div></div><p class="cert-status">Certification awarded</p></li>
 </ul></div>
-<div class="cert-group"><h3>CMMC CCP certification</h3>
-<p><strong>CMMC Certified Professional (CCP):</strong> Certification awarded by The Cyber AB.</p>
-</div>
 <div class="cert-group"><h3>Cloud</h3><ul class="cert-grid" role="list">
 <li class="cert-card"><div class="cert-label"><img class="cert-badge" src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="" width="52" height="52" loading="lazy" decoding="async"><div><h4>AWS Certified Cloud Practitioner</h4><p class="meta">Amazon Web Services</p></div></div><a href="https://www.credly.com/badges/360a6498-c014-4125-a533-a97718b5acaa" aria-label="Verify AWS Certified Cloud Practitioner">Verify</a></li>
 <li class="cert-card"><div class="cert-label"><img class="cert-badge" src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" alt="" width="52" height="52" loading="lazy" decoding="async"><div><h4>Microsoft Certified: Azure Fundamentals (AZ-900)</h4><p class="meta">Microsoft</p></div></div><a href="https://learn.microsoft.com/en-gb/users/clairetorrez-4084/credentials/43ca0d88b1b393c8" aria-label="Verify Microsoft Certified: Azure Fundamentals (AZ-900)">Verify</a></li>
