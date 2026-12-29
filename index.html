@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Claire Torrez, cybersecurity GRC and technology risk professional with federal control assurance, regulated systems, QA program leadership, and cloud compliance projects.">
-<title>Claire Torrez | IT Audit &amp; Technology Risk</title>
+<title>Claire Torrez | IT Audit, Technology Risk &amp; Cybersecurity GRC</title>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://clairetorrez.github.io/">
-<meta property="og:title" content="Claire Torrez | IT Audit &amp; Technology Risk">
+<meta property="og:title" content="Claire Torrez | IT Audit, Technology Risk &amp; Cybersecurity GRC">
 <meta property="og:description" content="Claire Torrez, cybersecurity GRC and technology risk professional with federal control assurance, regulated systems, QA program leadership, and cloud compliance projects.">
 <meta property="og:image" content="https://clairetorrez.github.io/portrait.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -15,7 +15,7 @@
 <meta property="og:image:height" content="384">
 <meta property="og:image:alt" content="Claire Torrez">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Claire Torrez | IT Audit &amp; Technology Risk">
+<meta name="twitter:title" content="Claire Torrez | IT Audit, Technology Risk &amp; Cybersecurity GRC">
 <meta name="twitter:description" content="Claire Torrez, cybersecurity GRC and technology risk professional with federal control assurance, regulated systems, QA program leadership, and cloud compliance projects.">
 <meta name="twitter:image" content="https://clairetorrez.github.io/portrait.jpg">
 <meta name="twitter:image:alt" content="Claire Torrez">
@@ -558,7 +558,7 @@ main h2::after { box-shadow:0 0 9px #d7a45b55; }
 <header>
 <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><img class="brand-icon" src="lantern.png" width="36" height="36" alt=""></span> Claire Torrez</a>
 <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" hidden>Menu</button>
-<nav id="main-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#notes">Lab notes</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Connect</a></nav>
+<nav id="main-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#resume">Experience</a><a href="#work">Projects</a><a href="#notes">Lab notes</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Connect</a></nav>
 <div class="header-tools">
 <button class="search-trigger" type="button" aria-label="Search portfolio" aria-haspopup="dialog" hidden></button>
 <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden><span aria-hidden="true"></span></button>
@@ -770,8 +770,8 @@ main h2::after { box-shadow:0 0 9px #d7a45b55; }
 </div>
 <footer class="site-footer">
 <div class="wrap footer-layout">
-<div class="footer-identity"><p class="footer-name"><img src="lantern.png" width="32" height="32" alt=""> Claire Torrez</p><p>IT Audit &amp; Technology Risk Professional</p></div>
-<nav aria-labelledby="footer-menu-title"><h2 id="footer-menu-title">Quick links</h2><ul role="list"><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#work">Projects</a></li><li><a href="#notes">Lab notes</a></li><li><a href="#skills">Skills</a></li><li><a href="#certifications">Certifications</a></li></ul></nav>
+<div class="footer-identity"><p class="footer-name"><img src="lantern.png" width="32" height="32" alt=""> Claire Torrez</p><p>IT Audit, Technology Risk &amp; Cybersecurity GRC</p></div>
+<nav aria-labelledby="footer-menu-title"><h2 id="footer-menu-title">Quick links</h2><ul role="list"><li><a href="#about">About</a></li><li><a href="#resume">Experience</a></li><li><a href="#work">Projects</a></li><li><a href="#notes">Lab notes</a></li><li><a href="#skills">Skills</a></li><li><a href="#certifications">Certifications</a></li></ul></nav>
 <div class="footer-connect"><h2><a href="#contact">Connect</a></h2><div><a href="https://www.linkedin.com/in/clairetorrez/">LinkedIn</a><a href="https://github.com/clairetorrez">GitHub</a></div></div>
 <div class="footer-bottom"><span>© 2026 Claire Torrez</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
 </div>
@@ -814,7 +814,10 @@ function renderMatches() {
       button.textContent = target === section || !title ? heading : heading + ' · ' + title;
       button.onclick = () => {
         searchDialog.close();
-        if (target !== section) target.querySelectorAll('details').forEach(detail => detail.open = true);
+        if (target !== section) {
+          target.closest('details')?.setAttribute('open', '');
+          target.querySelectorAll('details').forEach(detail => detail.open = true);
+        }
         target.tabIndex = -1;
         target.focus({preventScroll:true});
         target.scrollIntoView({block:'center'});
