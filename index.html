@@ -561,13 +561,6 @@ main h2::after { box-shadow:0 0 9px #d7a45b55; }
 /* Storybook accents: keep the portfolio's editorial layout and lantern identity. */
 :root { --storybook-lilac:#eee9ee; --storybook-gold:#d6b176; }
 .hero > div:first-child { position:relative; }
-.hero > div:first-child::after {
-  content:""; position:absolute; inset:15px 15px auto auto;
-  width:12px; aspect-ratio:1;
-  background:#e9c88a;
-  clip-path:polygon(50% 0,61% 37%,100% 50%,61% 63%,50% 100%,39% 63%,0 50%,39% 37%);
-  opacity:.54; pointer-events:none;
-}
 #work .story-card {
   background:linear-gradient(140deg,var(--panel) 58%,var(--storybook-lilac));
   border-color:#d9cdd9;
@@ -580,16 +573,6 @@ main h2::after { box-shadow:0 0 9px #d7a45b55; }
 [data-theme="dark"] #work .story-card { border-color:#626c67; }
 [data-theme="dark"] #work .story-card .card-body svg { color:#d5b8df; }
 [data-theme="dark"] #notes .learning-update { background:linear-gradient(120deg,var(--panel) 60%,#34483e); }
-@media(prefers-reduced-motion:no-preference) {
-  .hero:hover > div:first-child::after { animation:portfolio-glimmer 1.4s ease-out both; }
-  @keyframes portfolio-glimmer { 0%,100% { opacity:.54; transform:scale(1); } 45% { opacity:.9; transform:scale(1.2); } }
-}
-@media(max-width:680px) {
-  .hero > div:first-child::after { width:9px; top:10px; right:12px; }
-}
-@media print, (forced-colors:active) {
-  .hero > div:first-child::after {display:none}
-}
 </style>
 </head>
 <body id="top">
